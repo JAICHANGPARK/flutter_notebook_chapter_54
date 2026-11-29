@@ -65,7 +65,7 @@ class _FashionMainPageState extends State<FashionMainPage> {
                           child: Icon(
                             Icons.home_outlined,
                             size: 28,
-                            color: Colors.white,
+                            color:  pageNum == 0 ?  Colors.white : Colors.black,
                           ),
                         ),
                       ),
@@ -83,7 +83,9 @@ class _FashionMainPageState extends State<FashionMainPage> {
                             border: .all(color: Colors.grey[300]!),
                             color: pageNum == 1 ? .fromRGBO(38, 39, 36, 1) : Colors.white,
                           ),
-                          child: Icon(Icons.favorite_outline),
+                          child: Icon(Icons.favorite_outline,
+                            color:  pageNum == 1 ?  Colors.white : Colors.black,
+                          ),
                         ),
                       ),
                       Container(
