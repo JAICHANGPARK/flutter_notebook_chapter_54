@@ -49,17 +49,24 @@ class _FashionMainPageState extends State<FashionMainPage> {
                     mainAxisSize: .min,
                     spacing: 12,
                     children: [
-                      Container(
-                        height: 52,
-                        width: 52,
-                        decoration: BoxDecoration(
-                          borderRadius: .circular(16),
-                          color: .fromRGBO(38, 39, 36, 1),
-                        ),
-                        child: Icon(
-                          Icons.home_outlined,
-                          size: 28,
-                          color: Colors.white,
+                      GestureDetector(
+                        onTap: () {
+                          setState(() {
+                            pageNum = 0;
+                          });
+                        },
+                        child: Container(
+                          height: 52,
+                          width: 52,
+                          decoration: BoxDecoration(
+                            borderRadius: .circular(16),
+                            color: .fromRGBO(38, 39, 36, 1),
+                          ),
+                          child: Icon(
+                            Icons.home_outlined,
+                            size: 28,
+                            color: Colors.white,
+                          ),
                         ),
                       ),
                       GestureDetector(
