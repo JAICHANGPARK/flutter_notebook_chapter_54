@@ -11,6 +11,10 @@ class FashionDressesPage extends StatefulWidget {
 class _FashionDressesPageState extends State<FashionDressesPage> {
   @override
   Widget build(BuildContext context) {
-    return ;
+    return Column(
+      children: [
+
+      ],
+    );
   }
 }
