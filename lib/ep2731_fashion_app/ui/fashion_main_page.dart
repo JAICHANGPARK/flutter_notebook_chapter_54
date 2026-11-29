@@ -60,7 +60,7 @@ class _FashionMainPageState extends State<FashionMainPage> {
                           width: 52,
                           decoration: BoxDecoration(
                             borderRadius: .circular(16),
-                            color: .fromRGBO(38, 39, 36, 1),
+                            color: pageNum == 0 ? .fromRGBO(38, 39, 36, 1) : Colors.white,
                           ),
                           child: Icon(
                             Icons.home_outlined,
@@ -81,6 +81,7 @@ class _FashionMainPageState extends State<FashionMainPage> {
                           decoration: BoxDecoration(
                             borderRadius: .circular(16),
                             border: .all(color: Colors.grey[300]!),
+                            color: pageNum == 1 ? .fromRGBO(38, 39, 36, 1) : Colors.white,
                           ),
                           child: Icon(Icons.favorite_outline),
                         ),
