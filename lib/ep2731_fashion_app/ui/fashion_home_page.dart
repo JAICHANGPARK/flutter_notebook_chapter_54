@@ -356,12 +356,14 @@ class _FashionHomePageState extends State<FashionHomePage> {
                                     Container(
                                       decoration: BoxDecoration(
                                         color: Colors.white,
+                                        borderRadius: .circular(4),
                                       ),
                                       padding: .symmetric(horizontal: 12, vertical: 6),
                                       child: Text("New in",style: TextStyle(
                                         fontSize: 12,
                                       ),),
                                     ),
+                                    Gap(2),
                                     Text("Knitted Sweater"),
                                     Text(
                                       '\$49.00',
