@@ -327,22 +327,28 @@ class _FashionHomePageState extends State<FashionHomePage> {
                                 ),
                               ),
                               Positioned(
-                                  left: 12,
-                                  bottom: 12,
-                                  child: Column(children: [
-                                Container(
-                                  decoration: BoxDecoration(
-                                    color: Colors.white,
-
-                                  ),
-                                  child: Text("New in"),
-                                ),
+                                left: 12,
+                                bottom: 12,
+                                child: Column(
+                                  crossAxisAlignment: .start,
+                                  children: [
+                                    Container(
+                                      decoration: BoxDecoration(
+                                        color: Colors.white,
+                                      ),
+                                      child: Text("New in"),
+                                    ),
                                     Text("Knitted Sweater"),
-                                    Text('\$49.00',style: TextStyle(
-                                      fontWeight: .bold,
-                                      fontSize: 18,
-                                    ),)
-                              ],)),
+                                    Text(
+                                      '\$49.00',
+                                      style: TextStyle(
+                                        fontWeight: .bold,
+                                        fontSize: 18,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ),
                               Positioned(
                                 bottom: 0,
                                 left: 0,
