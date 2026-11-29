@@ -326,6 +326,15 @@ class _FashionHomePageState extends State<FashionHomePage> {
                                   child: Icon(Icons.favorite_border),
                                 ),
                               ),
+                              Positioned(child: Column(children: [
+                                Container(
+                                  decoration: BoxDecoration(
+                                    color: Colors.white,
+
+                                  ),
+                                  child: Text("New in"),
+                                )
+                              ],)),
                               Positioned(
                                 bottom: 0,
                                 left: 0,
