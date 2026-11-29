@@ -2,6 +2,8 @@ import 'package:flutter_notebook_chapter_54/ep2731_fashion_app/fashion_app.dart'
 import 'package:flutter_notebook_chapter_54/ep2731_fashion_app/ui/fashion_home_page.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'fashion_dresses_page.dart';
+
 class FashionMainPage extends StatefulWidget {
   const new({super.key});
 
@@ -23,7 +25,7 @@ class _FashionMainPageState extends State<FashionMainPage> {
             Positioned.fill(
               child: IndexedStack(
                 index: pageNum,
-                children: [FashionHomePage()],
+                children: [FashionHomePage(), FashionDressesPage()],
               ),
             ),
             Align(
