@@ -326,34 +326,11 @@ class _FashionHomePageState extends State<FashionHomePage> {
                                   child: Icon(Icons.favorite_border),
                                 ),
                               ),
-                              Positioned(
-                                left: 12,
-                                bottom: 12,
-                                child: Column(
-                                  crossAxisAlignment: .start,
-                                  children: [
-                                    Container(
-                                      decoration: BoxDecoration(
-                                        color: Colors.white,
-                                      ),
-                                      child: Text("New in"),
-                                    ),
-                                    Text("Knitted Sweater"),
-                                    Text(
-                                      '\$49.00',
-                                      style: TextStyle(
-                                        fontWeight: .bold,
-                                        fontSize: 18,
-                                      ),
-                                    ),
-                                  ],
-                                ),
-                              ),
+
                               Positioned(
                                 bottom: 0,
                                 left: 0,
                                 right: 0,
-
                                 child: Container(
                                   height: 80,
                                   decoration: BoxDecoration(
@@ -367,6 +344,33 @@ class _FashionHomePageState extends State<FashionHomePage> {
                                       ],
                                     ),
                                   ),
+                                ),
+                              ),
+                              Positioned(
+                                left: 12,
+                                bottom: 12,
+                                child: Column(
+                                  spacing: 6,
+                                  crossAxisAlignment: .start,
+                                  children: [
+                                    Container(
+                                      decoration: BoxDecoration(
+                                        color: Colors.white,
+                                      ),
+                                      padding: .symmetric(horizontal: 12, vertical: 6),
+                                      child: Text("New in",style: TextStyle(
+                                        fontSize: 12,
+                                      ),),
+                                    ),
+                                    Text("Knitted Sweater"),
+                                    Text(
+                                      '\$49.00',
+                                      style: TextStyle(
+                                        fontWeight: .bold,
+                                        fontSize: 18,
+                                      ),
+                                    ),
+                                  ],
                                 ),
                               ),
                             ],
