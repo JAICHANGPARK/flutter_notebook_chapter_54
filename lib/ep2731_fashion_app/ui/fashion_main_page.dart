@@ -60,12 +60,14 @@ class _FashionMainPageState extends State<FashionMainPage> {
                           width: 52,
                           decoration: BoxDecoration(
                             borderRadius: .circular(16),
-                            color: pageNum == 0 ? .fromRGBO(38, 39, 36, 1) : Colors.white,
+                            color: pageNum == 0
+                                ? .fromRGBO(38, 39, 36, 1)
+                                : Colors.white,
                           ),
                           child: Icon(
                             Icons.home_outlined,
                             size: 28,
-                            color:  pageNum == 0 ?  Colors.white : Colors.black,
+                            color: pageNum == 0 ? Colors.white : Colors.black,
                           ),
                         ),
                       ),
@@ -81,10 +83,12 @@ class _FashionMainPageState extends State<FashionMainPage> {
                           decoration: BoxDecoration(
                             borderRadius: .circular(16),
                             border: .all(color: Colors.grey[300]!),
-                            color: pageNum == 1 ? .fromRGBO(38, 39, 36, 1) : Colors.white,
+                            color: pageNum == 1
+                                ? .fromRGBO(38, 39, 36, 1)
+                                : Colors.white,
                           ),
                           child: Icon(Icons.favorite_outline,
-                            color:  pageNum == 1 ?  Colors.white : Colors.black,
+                            color: pageNum == 1 ? Colors.white : Colors.black,
                           ),
                         ),
                       ),
