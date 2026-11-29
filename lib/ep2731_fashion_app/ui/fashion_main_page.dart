@@ -62,14 +62,21 @@ class _FashionMainPageState extends State<FashionMainPage> {
                           color: Colors.white,
                         ),
                       ),
-                      Container(
-                        height: 52,
-                        width: 52,
-                        decoration: BoxDecoration(
-                          borderRadius: .circular(16),
-                          border: .all(color: Colors.grey[300]!),
+                      GestureDetector(
+                        onTap: () {
+                          setState(() {
+                            pageNum = 1;
+                          });
+                        },
+                        child: Container(
+                          height: 52,
+                          width: 52,
+                          decoration: BoxDecoration(
+                            borderRadius: .circular(16),
+                            border: .all(color: Colors.grey[300]!),
+                          ),
+                          child: Icon(Icons.favorite_outline),
                         ),
-                        child: Icon(Icons.favorite_outline),
                       ),
                       Container(
                         height: 52,
