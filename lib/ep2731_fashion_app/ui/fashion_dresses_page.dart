@@ -85,9 +85,18 @@ class _FashionDressesPageState extends State<FashionDressesPage> {
               ],
             ),
           ),
-          SizedBox(height: 58, child: Placeholder()),
-          Expanded(child: GridView.builder(
+          SizedBox(height: 58, child: ListView(
+            children: [
+              Container(decoration: BoxDecoration(
+                borderRadius: .circular(15),
+                color: Colors.black,
 
+              ),
+              child: Center(child: Text("All",style: TextStyle(color: Colors.white),),),
+              )
+            ],
+          )),
+          Expanded(child: GridView.builder(
             gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
               crossAxisCount: 2,
               crossAxisSpacing: 16,
