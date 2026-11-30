@@ -50,10 +50,38 @@ class _FashionDressesPageState extends State<FashionDressesPage> {
                 child: Badge(
                   child: Icon(Icons.shopping_bag_outlined),
                   label: Text("2"),
-
                 )
               ),
             ],
+          ),
+          Container(
+            decoration: BoxDecoration(
+              color: Colors.grey[100],
+              borderRadius: .circular(16),
+            ),
+            padding: .symmetric(horizontal: 8, vertical: 4),
+            child: Row(
+              spacing: 12,
+              children: [
+                Icon(Icons.search),
+                Expanded(
+                  child: TextField(
+                    decoration: InputDecoration(
+                      border: .none,
+                      hintText: "Search for brands, styles...",
+                    ),
+                  ),
+                ),
+                Container(
+                  padding: .all(12),
+                  decoration: BoxDecoration(
+                    color: Colors.black,
+                    borderRadius: .circular(16),
+                  ),
+                  child: Icon(Icons.tune, color: Colors.white,),
+                ),
+              ],
+            ),
           ),
         ],
       ),
