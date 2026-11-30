@@ -86,6 +86,7 @@ class _FashionDressesPageState extends State<FashionDressesPage> {
             ),
           ),
           SizedBox(height: 58, child: ListView(
+            scrollDirection: .horizontal,
             children: [
               Container(decoration: BoxDecoration(
                 borderRadius: .circular(15),
