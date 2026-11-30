@@ -85,102 +85,115 @@ class _FashionDressesPageState extends State<FashionDressesPage> {
               ],
             ),
           ),
-          SizedBox(height: 58, child: ListView(
-            scrollDirection: .horizontal,
-            children: [
-              Container(decoration: BoxDecoration(
-                borderRadius: .circular(15),
-                color: Colors.black,
-
-              ),
-              child: Center(child: Text("All",style: TextStyle(color: Colors.white),),),
-              )
-            ],
-          )),
-          Expanded(child: GridView.builder(
-            gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-              crossAxisCount: 2,
-              crossAxisSpacing: 16,
-              mainAxisSpacing: 16,
-              childAspectRatio: .7,
-            ),
-
-            itemBuilder: (context, index) {
-              return Container(
-                decoration: ShapeDecoration(
-                  shape: RoundedSuperellipseBorder(
-                    borderRadius: .circular(20),
+          SizedBox(
+            height: 58,
+            child: ListView(
+              scrollDirection: .horizontal,
+              children: [
+                Container(
+                  decoration: BoxDecoration(
+                    borderRadius: .circular(15),
+                    color: Colors.black,
                   ),
-                  color: Color.fromRGBO(212, 210, 211, 1),
+                  margin: .only(right: 12),
+                  child: Center(
+                    child: Text("All", style: TextStyle(color: Colors.white)),
+                  ),
                 ),
-                child: Stack(
-                  children: [
-                    Positioned(
-                      right: 8,
-                      top: 8,
-                      child: Container(
-                        padding: .all(12),
-                        decoration: BoxDecoration(
-                          borderRadius: .circular(14),
-                          color: Colors.white,
-                        ),
-                        child: Icon(Icons.favorite_border),
-                      ),
-                    ),
+                Container(
+                  decoration: BoxDecoration(
+                    borderRadius: .circular(15),
+                    color: Colors.grey[300],
+                  ),
+                  child: Center(child: Text("Dresses", style: TextStyle())),
+                ),
+              ],
+            ),
+          ),
+          Expanded(
+            child: GridView.builder(
+              gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                crossAxisCount: 2,
+                crossAxisSpacing: 16,
+                mainAxisSpacing: 16,
+                childAspectRatio: .7,
+              ),
 
-                    Positioned(
-                      bottom: 0,
-                      left: 0,
-                      right: 0,
-                      child: Container(
-                        height: 80,
-                        decoration: BoxDecoration(
-                          borderRadius: .circular(14),
-                          gradient: LinearGradient(
-                            begin: .bottomCenter,
-                            end: .topCenter,
-                            colors: [
-                                  .fromRGBO(229, 231, 231, 1),
-                                  .fromRGBO(212, 210, 211, 1),
-                            ],
+              itemBuilder: (context, index) {
+                return Container(
+                  decoration: ShapeDecoration(
+                    shape: RoundedSuperellipseBorder(
+                      borderRadius: .circular(20),
+                    ),
+                    color: Color.fromRGBO(212, 210, 211, 1),
+                  ),
+                  child: Stack(
+                    children: [
+                      Positioned(
+                        right: 8,
+                        top: 8,
+                        child: Container(
+                          padding: .all(12),
+                          decoration: BoxDecoration(
+                            borderRadius: .circular(14),
+                            color: Colors.white,
+                          ),
+                          child: Icon(Icons.favorite_border),
+                        ),
+                      ),
+
+                      Positioned(
+                        bottom: 0,
+                        left: 0,
+                        right: 0,
+                        child: Container(
+                          height: 80,
+                          decoration: BoxDecoration(
+                            borderRadius: .circular(14),
+                            gradient: LinearGradient(
+                              begin: .bottomCenter,
+                              end: .topCenter,
+                              colors: [
+                                .fromRGBO(229, 231, 231, 1),
+                                .fromRGBO(212, 210, 211, 1),
+                              ],
+                            ),
                           ),
                         ),
                       ),
-                    ),
-                    Positioned(
-                      left: 12,
-                      bottom: 12,
-                      child: Column(
-                        spacing: 6,
-                        crossAxisAlignment: .start,
-                        children: [
-                          Container(
-                            decoration: BoxDecoration(
-                              color: Colors.white,
-                              borderRadius: .circular(4),
+                      Positioned(
+                        left: 12,
+                        bottom: 12,
+                        child: Column(
+                          spacing: 6,
+                          crossAxisAlignment: .start,
+                          children: [
+                            Container(
+                              decoration: BoxDecoration(
+                                color: Colors.white,
+                                borderRadius: .circular(4),
+                              ),
+                              padding: .symmetric(horizontal: 12, vertical: 6),
+                              child: Text(
+                                "New in",
+                                style: TextStyle(fontSize: 12),
+                              ),
                             ),
-                            padding: .symmetric(horizontal: 12, vertical: 6),
-                            child: Text("New in",style: TextStyle(
-                              fontSize: 12,
-                            ),),
-                          ),
-                          Gap(2),
-                          Text("Knitted Sweater"),
-                          Text(
-                            '\$49.00',
-                            style: TextStyle(
-                              fontWeight: .bold,
-                              fontSize: 18,
+                            Gap(2),
+                            Text("Knitted Sweater"),
+                            Text(
+                              '\$49.00',
+                              style: TextStyle(fontWeight: .bold, fontSize: 18),
                             ),
-                          ),
-                        ],
+                          ],
+                        ),
                       ),
-                    ),
-                  ],
-                ),
-              );
-            },
-          ),)
+                    ],
+                  ),
+                );
+              },
+            ),
+          ),
         ],
       ),
     );
