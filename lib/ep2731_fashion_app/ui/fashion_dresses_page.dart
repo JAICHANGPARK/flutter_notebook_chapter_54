@@ -13,6 +13,7 @@ class _FashionDressesPageState extends State<FashionDressesPage> {
     return Column(
       children: [
         Row(
+          spacing: 8,
           children: [
             Container(
               padding: .all(16),
