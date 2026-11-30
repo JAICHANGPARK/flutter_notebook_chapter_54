@@ -13,6 +13,18 @@ class _FashionDressesPageState extends State<FashionDressesPage> {
   Widget build(BuildContext context) {
     return Column(
       children: [
+        Row(
+          children: [
+            Container(
+              padding: .all(16),
+              decoration: BoxDecoration(
+                color: Colors.grey[100],
+                borderRadius: .circular(12),
+              ),
+              child: Icon(Icons.arrow_back),
+            ),
+          ],
+        )
 
       ],
     );
