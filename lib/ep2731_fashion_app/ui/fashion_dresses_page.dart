@@ -50,7 +50,7 @@ class _FashionDressesPageState extends State<FashionDressesPage> {
                 child: Badge(
                   child: Icon(Icons.shopping_bag_outlined),
                   label: Text("2"),
-                )
+                ),
               ),
             ],
           ),
@@ -78,11 +78,12 @@ class _FashionDressesPageState extends State<FashionDressesPage> {
                     color: Colors.black,
                     borderRadius: .circular(16),
                   ),
-                  child: Icon(Icons.tune, color: Colors.white,),
+                  child: Icon(Icons.tune, color: Colors.white),
                 ),
               ],
             ),
           ),
+          SizedBox(height: 52, child: Placeholder()),
         ],
       ),
     );
