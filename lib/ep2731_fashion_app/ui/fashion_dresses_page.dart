@@ -95,12 +95,14 @@ class _FashionDressesPageState extends State<FashionDressesPage> {
                     borderRadius: .circular(15),
                     color: Colors.black,
                   ),
+                  padding: .symmetric(horizontal: 24),
                   margin: .only(right: 12),
                   child: Center(
                     child: Text("All", style: TextStyle(color: Colors.white)),
                   ),
                 ),
                 Container(
+                  margin: .only(right: 12),
                   decoration: BoxDecoration(
                     borderRadius: .circular(15),
                     color: Colors.grey[300],
