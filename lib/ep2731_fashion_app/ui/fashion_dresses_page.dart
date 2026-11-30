@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-
 class FashionDressesPage extends StatefulWidget {
   const new({super.key});
 
@@ -23,9 +22,16 @@ class _FashionDressesPageState extends State<FashionDressesPage> {
               ),
               child: Icon(Icons.arrow_back),
             ),
+            Expanded(
+              child: Center(
+                child: Text(
+                  "Dresses",
+                  style: TextStyle(fontWeight: .bold, fontSize: 16),
+                ),
+              ),
+            ),
           ],
-        )
-
+        ),
       ],
     );
   }
