@@ -14,6 +14,7 @@ class _FashionDressesPageState extends State<FashionDressesPage> {
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 16),
       child: Column(
+        spacing: 24,
         children: [
           Row(
             spacing: 8,
@@ -86,7 +87,7 @@ class _FashionDressesPageState extends State<FashionDressesPage> {
           ),
           SizedBox(height: 58, child: Placeholder()),
           Expanded(child: GridView.builder(
-            physics: NeverScrollableScrollPhysics(),
+
             gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
               crossAxisCount: 2,
               crossAxisSpacing: 16,
