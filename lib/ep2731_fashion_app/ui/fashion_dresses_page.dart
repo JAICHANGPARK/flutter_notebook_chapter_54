@@ -110,6 +110,24 @@ class _FashionDressesPageState extends State<FashionDressesPage> {
                   ),
                   child: Center(child: Text("Dresses", style: TextStyle())),
                 ),
+                Container(
+                  padding: .symmetric(horizontal: 24),
+                  margin: .only(right: 12),
+                  decoration: BoxDecoration(
+                    borderRadius: .circular(15),
+                    color: Colors.grey[300],
+                  ),
+                  child: Center(child: Text("Tops", style: TextStyle())),
+                ),
+                Container(
+                  padding: .symmetric(horizontal: 24),
+                  margin: .only(right: 12),
+                  decoration: BoxDecoration(
+                    borderRadius: .circular(15),
+                    color: Colors.grey[300],
+                  ),
+                  child: Center(child: Text("Shoes", style: TextStyle())),
+                ),
               ],
             ),
           ),
