@@ -83,7 +83,8 @@ class _FashionDressesPageState extends State<FashionDressesPage> {
               ],
             ),
           ),
-          SizedBox(height: 52, child: Placeholder()),
+          SizedBox(height: 58, child: Placeholder()),
+          Expanded(child: )
         ],
       ),
     );
