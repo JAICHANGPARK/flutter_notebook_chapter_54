@@ -11,6 +11,8 @@ class TripPlanHomePage extends StatefulWidget {
 class _TripPlanHomePageState extends State<TripPlanHomePage> {
   @override
   Widget build(BuildContext context) {
-    return Column();
+    return Column(
+      children: [Placeholder()],
+    );
   }
 }
