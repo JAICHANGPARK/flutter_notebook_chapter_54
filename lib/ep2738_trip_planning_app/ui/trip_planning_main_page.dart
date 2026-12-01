@@ -15,7 +15,10 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
       body: SafeArea(
         child: Stack(children: [
           Positioned.fill(child: IndexedStack(
-            children: [],
+            children: [
+              Placeholder(),
+              Placeholder()
+            ],
           )),
           Positioned(
               left: 24,
