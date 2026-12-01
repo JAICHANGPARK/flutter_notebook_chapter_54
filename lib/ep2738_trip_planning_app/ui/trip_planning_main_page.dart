@@ -14,8 +14,13 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
       backgroundColor: .fromRGBO(242, 242, 242, 1),
       body: SafeArea(
         child: Stack(children: [
+          Positioned.fill(child: IndexedStack(
+            children: [],
+          )),
           Positioned(
-
+              left: 24,
+              right: 24,
+              bottom: 12,
               child: Container(
             height: 72,
             child: Placeholder(),
