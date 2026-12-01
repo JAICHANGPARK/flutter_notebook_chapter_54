@@ -1,5 +1,14 @@
 # flutter_notebook_chapter_54
 
+# EP2738
+
+- Group Travel Planning & Collaborative Trip Mobile App
+- Sadekur Rahman (AI Design Engineer)
+- https://dribbble.com/shots/27933073-Group-Travel-Planning-Collaborative-Trip-Mobile-App
+
+<img src="https://cdn.dribbble.com/userupload/49685575/file/4847041c60265d19b532b07460432103.png?resize=2048x1536&vertical=center" alt=""/>
+
+
 # EP2731-2737
 
 - Fashion Shopping App UI – Modern E-commerce Mobile App Design
