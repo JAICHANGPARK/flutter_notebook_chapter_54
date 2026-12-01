@@ -10,6 +10,8 @@ class TripPlanningApp extends StatefulWidget {
 class _TripPlanningAppState extends State<TripPlanningApp> {
   @override
   Widget build(BuildContext context) {
-    return ;
+    return MaterialApp(
+      
+    );
   }
 }
