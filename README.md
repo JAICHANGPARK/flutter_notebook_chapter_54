@@ -6,7 +6,7 @@
 - Sadekur Rahman (AI Design Engineer)
 - https://dribbble.com/shots/27933073-Group-Travel-Planning-Collaborative-Trip-Mobile-App
 
-<img src="https://cdn.dribbble.com/userupload/49685575/file/4847041c60265d19b532b07460432103.png?resize=2048x1536&vertical=center" alt=""/>
+<img src="https://cdn.dribbble.com/userupload/49779314/file/7435f72e401d1c9d306af5d9c3136d7d.jpg?resize=1905x1429&vertical=center" alt=""/>
 
 
 # EP2731-2737
