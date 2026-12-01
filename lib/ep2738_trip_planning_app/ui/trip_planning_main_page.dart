@@ -1,3 +1,5 @@
+import 'package:flutter_notebook_chapter_54/ep2738_trip_planning_app/ui/trip_plan_chat_page.dart';
+import 'package:flutter_notebook_chapter_54/ep2738_trip_planning_app/ui/trip_plan_home_page.dart';
 import 'package:material_ui/material_ui.dart';
 
 class TripPlanningMainPage extends StatefulWidget {
@@ -16,8 +18,8 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
         child: Stack(children: [
           Positioned.fill(child: IndexedStack(
             children: [
-              Placeholder(),
-              Placeholder()
+              TripPlanHomePage(),
+              TripPlanChatPage(),
             ],
           )),
           Positioned(
