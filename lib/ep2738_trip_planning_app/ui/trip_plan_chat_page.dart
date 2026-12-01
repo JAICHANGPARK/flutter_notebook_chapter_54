@@ -10,6 +10,8 @@ class TripPlanChatPage extends StatefulWidget {
 class _TripPlanChatPageState extends State<TripPlanChatPage> {
   @override
   Widget build(BuildContext context) {
-    return  Column();
+    return  Column(
+      children: [Placeholder()],
+    );
   }
 }
