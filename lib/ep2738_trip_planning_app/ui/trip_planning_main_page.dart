@@ -12,7 +12,16 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: .fromRGBO(242, 242, 242, 1),
-      body: Stack(children: []),
+      body: SafeArea(
+        child: Stack(children: [
+          Positioned(
+
+              child: Container(
+            height: 72,
+            child: Placeholder(),
+          ))
+        ]),
+      ),
     );
   }
 }
