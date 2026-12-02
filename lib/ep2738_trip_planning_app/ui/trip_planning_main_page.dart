@@ -38,15 +38,16 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                           color: Colors.white,
                           shadows: [
                             BoxShadow(
-                              color: Colors.black.withValues(alpha: .05,
-                              ),
+                              color: Colors.black.withValues(alpha: .05),
                               spreadRadius: 2,
-                              blurRadius: 20
+                              blurRadius: 20,
                             ),
                           ],
                         ),
-
                       ),
+                    ),
+                    Container(
+                      decoration: ShapeDecoration(shape: StadiumBorder()),
                     ),
                   ],
                 ),
