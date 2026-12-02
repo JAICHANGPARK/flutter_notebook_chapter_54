@@ -27,7 +27,7 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
               right: 24,
               bottom: 12,
               child: Container(
-                height: 72,
+                height: 68,
                 child: Row(
                   spacing: 16,
                   children: [
@@ -47,7 +47,25 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                       ),
                     ),
                     Container(
-                      decoration: ShapeDecoration(shape: StadiumBorder()),
+                      height: 68,
+                      decoration: ShapeDecoration(
+                        shape: StadiumBorder(),
+                        color: Colors.white,
+                        shadows: [
+                          BoxShadow(
+                            color: Colors.black.withValues(alpha: .05),
+                            spreadRadius: 2,
+                            blurRadius: 20,
+                          ),
+                        ],
+                      ),
+                      padding: .all(4),
+                      child: Row(
+                        children: [
+                          Icon(Icons.chat_bubble),
+
+                        ],
+                      ),
                     ),
                   ],
                 ),
