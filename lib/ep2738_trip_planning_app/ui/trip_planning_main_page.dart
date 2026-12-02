@@ -28,7 +28,7 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
               bottom: 12,
               child: Container(
             height: 72,
-            child: Placeholder(),
+            child: Row(children: [],)
           ))
         ]),
       ),
