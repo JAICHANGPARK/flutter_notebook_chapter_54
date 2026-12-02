@@ -46,8 +46,12 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                         ),
                         child: Row(
                           children: [
-
-                            Expanded(child: TextField()),
+                            Expanded(child: TextField(
+                              decoration: InputDecoration(
+                                border: .none
+                              ),
+                            )),
+                            Icon(Icons.mic_outlined)
                           ],
                         ),
                       ),
