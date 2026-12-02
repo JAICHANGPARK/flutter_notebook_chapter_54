@@ -63,8 +63,21 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                       padding: .all(4),
                       child: Row(
                         children: [
-                          Icon(Icons.chat_bubble),
+                          Expanded(
+                            child: Container(
+                              decoration: ShapeDecoration(shape: StadiumBorder(),
+                                // color: Colors.grey[100],
+                              ),
+                              child:  Icon(Icons.chat_bubble_outline),
+                            ),
+                          ),
 
+                          Container(
+                            decoration: ShapeDecoration(shape: StadiumBorder(),
+                            color: Colors.grey[100],
+                            ),
+                            child: Icon(Icons.timer_outlined),
+                          ),
                         ],
                       ),
                     ),
