@@ -35,7 +35,11 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                         decoration: ShapeDecoration(
                           shape: StadiumBorder(),
                           color: Colors.white,
-                          shadows: [],
+                          shadows: [
+                            BoxShadow(
+                              color: Colors.black.withValues(alpha: .1),
+                            ),
+                          ],
                         ),
 
                       ),
