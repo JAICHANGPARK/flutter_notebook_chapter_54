@@ -33,6 +33,7 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                   children: [
                     Expanded(
                       child: Container(
+                        padding: .symmetric(horizontal: 12, vertical: 12),
                         decoration: ShapeDecoration(
                           shape: StadiumBorder(),
                           color: Colors.white,
@@ -48,7 +49,10 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                           children: [
                             Expanded(child: TextField(
                               decoration: InputDecoration(
-                                border: .none
+                                contentPadding: .only(bottom: 12,left: 12),
+                                border: .none,
+                                hintText: "Type away.."
+
                               ),
                             )),
                             Icon(Icons.mic_outlined)
