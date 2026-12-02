@@ -29,6 +29,7 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
               child: Container(
                 height: 72,
                 child: Row(
+                  spacing: 16,
                   children: [
                     Expanded(
                       child: Container(
@@ -41,7 +42,6 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                               ),
                               spreadRadius: 2,
                               blurRadius: 20
-
                             ),
                           ],
                         ),
