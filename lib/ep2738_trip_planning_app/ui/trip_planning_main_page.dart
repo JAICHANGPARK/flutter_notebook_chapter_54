@@ -48,7 +48,7 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                     ),
                     Container(
                       height: 68,
-                      width: 100,
+                      width: 130,
                       decoration: ShapeDecoration(
                         shape: StadiumBorder(),
                         color: Colors.white,
@@ -72,11 +72,15 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                             ),
                           ),
 
-                          Container(
-                            decoration: ShapeDecoration(shape: StadiumBorder(),
-                            color: Colors.grey[100],
+                          Expanded(
+
+                            child: Container(
+                              height: 52,
+                              decoration: ShapeDecoration(shape: StadiumBorder(),
+                              color: Colors.grey[100],
+                              ),
+                              child: Icon(Icons.timer_outlined),
                             ),
-                            child: Icon(Icons.timer_outlined),
                           ),
                         ],
                       ),
