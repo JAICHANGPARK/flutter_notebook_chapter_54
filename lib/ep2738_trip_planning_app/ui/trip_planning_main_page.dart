@@ -44,6 +44,12 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                             ),
                           ],
                         ),
+                        child: Row(
+                          children: [
+
+                            Expanded(child: TextField()),
+                          ],
+                        ),
                       ),
                     ),
                     Container(
