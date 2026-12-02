@@ -27,7 +27,7 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
               right: 24,
               bottom: 12,
               child: Container(
-                height: 68,
+                height: 62,
                 child: Row(
                   spacing: 16,
                   children: [
@@ -48,6 +48,7 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                     ),
                     Container(
                       height: 68,
+                      width: 100,
                       decoration: ShapeDecoration(
                         shape: StadiumBorder(),
                         color: Colors.white,
