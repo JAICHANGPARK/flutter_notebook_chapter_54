@@ -52,7 +52,6 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                                 contentPadding: .only(bottom: 12,left: 12),
                                 border: .none,
                                 hintText: "Type away.."
-
                               ),
                             )),
                             Icon(Icons.mic_outlined)
