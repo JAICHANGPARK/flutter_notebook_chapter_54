@@ -95,20 +95,32 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
           ],
         ),
         Divider(),
-        Row(
+        Column(
+          spacing: 12,
           children: [
-            Text("2 Booking, 2 Locations"),
-            Spacer(),
-            Text("Timeline"),
-            Icon(Icons.keyboard_arrow_down)
+            Row(
+              children: [
+                Text("2 Booking, 2 Locations"),
+                Spacer(),
+                Text("Timeline"),
+                Icon(Icons.keyboard_arrow_down)
+              ],
+            ),
+            Container(
+              height: 120,
+              decoration: BoxDecoration(
+                color: Colors.white,
+              ),
+            ),
+            Container(
+              height: 120,
+              decoration: BoxDecoration(
+                color: Colors.white,
+              ),
+            )
           ],
-        ),
-        Container(
-          height: 120,
-          decoration: BoxDecoration(
-            color: Colors.white,
-          ),
         )
+
 
       ],
     );
