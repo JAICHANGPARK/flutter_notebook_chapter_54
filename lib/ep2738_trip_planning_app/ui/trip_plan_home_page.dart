@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-
 class TripPlanHomePage extends StatefulWidget {
   const new({super.key});
 
@@ -12,7 +11,17 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
   @override
   Widget build(BuildContext context) {
     return Column(
-      children: [Placeholder()],
+      children: [
+        Row(
+          children: [
+            Text("Home"),
+            Container(
+              decoration: BoxDecoration(shape: .circle),
+              child: Icon(Icons.notifications),
+            ),
+          ],
+        ),
+      ],
     );
   }
 }
