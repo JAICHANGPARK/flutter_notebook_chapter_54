@@ -12,18 +12,49 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
   Widget build(BuildContext context) {
     return Column(
       children: [
-        Row(
-          children: [
-            Text("Home"),
-            Container(
-              decoration: BoxDecoration(
-                shape: .circle,
-                color: Colors.white,
-                boxShadow: [],
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+          child: Row(
+            spacing: 8,
+            children: [
+              Text("Home",style: TextStyle(
+                fontWeight: .bold,
+                fontSize: 28,
+              ),),
+              Spacer(),
+              Container(
+                padding: .all(8),
+                decoration: BoxDecoration(
+                  shape: .circle,
+                  color: Colors.white,
+                  boxShadow: [
+                    BoxShadow(
+                      color: Colors.black.withValues(alpha: .05),
+                      blurRadius: 12,
+                      spreadRadius: 4
+
+                    )
+                  ],
+                ),
+                child: Icon(Icons.notifications),
               ),
-              child: Icon(Icons.notifications),
-            ),
-          ],
+              Container(
+                padding: .all(8),
+                decoration: BoxDecoration(
+                  shape: .circle,
+                  color: Colors.white,
+                  boxShadow: [
+                    BoxShadow(
+                        color: Colors.black.withValues(alpha: .05),
+                        blurRadius: 12,
+                        spreadRadius: 4
+                    )
+                  ],
+                ),
+                child: Icon(Icons.menu),
+              ),
+            ],
+          ),
         ),
       ],
     );
