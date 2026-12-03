@@ -16,7 +16,11 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
           children: [
             Text("Home"),
             Container(
-              decoration: BoxDecoration(shape: .circle),
+              decoration: BoxDecoration(
+                shape: .circle,
+                color: Colors.white,
+                boxShadow: [],
+              ),
               child: Icon(Icons.notifications),
             ),
           ],
