@@ -19,10 +19,7 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
           Row(
             spacing: 8,
             children: [
-              Text("Home",style: TextStyle(
-                fontWeight: .bold,
-                fontSize: 28,
-              ),),
+              Text("Home", style: TextStyle(fontWeight: .bold, fontSize: 28)),
               Spacer(),
               Container(
                 padding: .all(8),
@@ -31,11 +28,10 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                   color: Colors.white,
                   boxShadow: [
                     BoxShadow(
-                        color: Colors.black.withValues(alpha: .05),
-                        blurRadius: 12,
-                        spreadRadius: 4
-
-                    )
+                      color: Colors.black.withValues(alpha: .05),
+                      blurRadius: 12,
+                      spreadRadius: 4,
+                    ),
                   ],
                 ),
                 child: Icon(Icons.notifications),
@@ -47,10 +43,10 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                   color: Colors.white,
                   boxShadow: [
                     BoxShadow(
-                        color: Colors.black.withValues(alpha: .05),
-                        blurRadius: 12,
-                        spreadRadius: 4
-                    )
+                      color: Colors.black.withValues(alpha: .05),
+                      blurRadius: 12,
+                      spreadRadius: 4,
+                    ),
                   ],
                 ),
                 child: Icon(Icons.menu),
@@ -60,37 +56,25 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
           Text.rich(
             TextSpan(
               children: [
-                TextSpan(
-                  text: "Weekend",
-                ),
-                TextSpan(
-                  text: "Escape to",
-                ),
+                TextSpan(text: "Weekend"),
+                TextSpan(text: "Escape to"),
               ],
-            )
+            ),
           ),
           Row(
             children: [
               Container(
                 height: 42,
                 width: 42,
-                decoration: BoxDecoration(
-                  color: Colors.green,
-                ),
+                decoration: BoxDecoration(color: Colors.green),
               ),
               Text("Beautiful Bali"),
-
             ],
           ),
           Row(
             children: [
-              Container(
-                height: 42,
-                width: 120,
-                child: Placeholder(),
-              ),
-              Text("3 traveler")
-
+              Container(height: 42, width: 120, child: Placeholder()),
+              Text("3 traveler"),
             ],
           ),
           Divider(),
@@ -102,25 +86,19 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                   Text("2 Booking, 2 Locations"),
                   Spacer(),
                   Text("Timeline"),
-                  Icon(Icons.keyboard_arrow_down)
+                  Icon(Icons.keyboard_arrow_down),
                 ],
               ),
               Container(
                 height: 120,
-                decoration: BoxDecoration(
-                  color: Colors.white,
-                ),
+                decoration: BoxDecoration(color: Colors.white),
               ),
               Container(
                 height: 120,
-                decoration: BoxDecoration(
-                  color: Colors.white,
-                ),
-              )
+                decoration: BoxDecoration(color: Colors.white),
+              ),
             ],
-          )
-
-
+          ),
         ],
       ),
     );
