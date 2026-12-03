@@ -11,6 +11,8 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
   @override
   Widget build(BuildContext context) {
     return Column(
+      crossAxisAlignment: .start,
+      spacing: 16,
       children: [
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
@@ -56,6 +58,58 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
             ],
           ),
         ),
+        Text.rich(
+          TextSpan(
+            children: [
+              TextSpan(
+                text: "Weekend",
+              ),
+              TextSpan(
+                text: "Escape to",
+              ),
+            ],
+          )
+        ),
+        Row(
+          children: [
+            Container(
+              height: 42,
+              width: 42,
+              decoration: BoxDecoration(
+                color: Colors.green,
+              ),
+            ),
+            Text("Beautiful Bali"),
+
+          ],
+        ),
+        Row(
+          children: [
+            Container(
+              height: 42,
+              width: 120,
+              child: Placeholder(),
+            ),
+            Text("3 traveler")
+
+          ],
+        ),
+        Divider(),
+        Row(
+          children: [
+            Text("2 Booking, 2 Locations"),
+            Spacer(),
+            Text("Timeline"),
+            Icon(Icons.keyboard_arrow_down)
+          ],
+        ),
+        Container(
+          height: 120,
+          decoration: BoxDecoration(
+            color: Colors.white,
+          ),
+        )
+
       ],
     );
   }
