@@ -47,14 +47,16 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                         ),
                         child: Row(
                           children: [
-                            Expanded(child: TextField(
-                              decoration: InputDecoration(
-                                contentPadding: .only(bottom: 12,left: 12),
-                                border: .none,
-                                hintText: "Type away.."
+                            Expanded(
+                              child: TextField(
+                                decoration: InputDecoration(
+                                  contentPadding: .only(bottom: 12, left: 12),
+                                  border: .none,
+                                  hintText: "Type away..",
+                                ),
                               ),
-                            )),
-                            Icon(Icons.mic_outlined)
+                            ),
+                            Icon(Icons.mic_outlined),
                           ],
                         ),
                       ),
@@ -78,19 +80,20 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                         children: [
                           Expanded(
                             child: Container(
-                              decoration: ShapeDecoration(shape: StadiumBorder(),
+                              decoration: ShapeDecoration(
+                                shape: StadiumBorder(),
                                 // color: Colors.grey[100],
                               ),
-                              child:  Icon(Icons.chat_bubble_outline),
+                              child: Icon(Icons.chat_bubble_outline),
                             ),
                           ),
 
                           Expanded(
-
                             child: Container(
                               height: 52,
-                              decoration: ShapeDecoration(shape: StadiumBorder(),
-                              color: Colors.grey[100],
+                              decoration: ShapeDecoration(
+                                shape: StadiumBorder(),
+                                color: Colors.grey[100],
                               ),
                               child: Icon(Icons.timer_outlined),
                             ),
