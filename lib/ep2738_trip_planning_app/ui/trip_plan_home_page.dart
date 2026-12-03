@@ -10,13 +10,13 @@ class TripPlanHomePage extends StatefulWidget {
 class _TripPlanHomePageState extends State<TripPlanHomePage> {
   @override
   Widget build(BuildContext context) {
-    return Column(
-      crossAxisAlignment: .start,
-      spacing: 16,
-      children: [
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-          child: Row(
+    return Padding(
+      padding: const EdgeInsets.all(16.0),
+      child: Column(
+        crossAxisAlignment: .start,
+        spacing: 16,
+        children: [
+          Row(
             spacing: 8,
             children: [
               Text("Home",style: TextStyle(
@@ -31,9 +31,9 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                   color: Colors.white,
                   boxShadow: [
                     BoxShadow(
-                      color: Colors.black.withValues(alpha: .05),
-                      blurRadius: 12,
-                      spreadRadius: 4
+                        color: Colors.black.withValues(alpha: .05),
+                        blurRadius: 12,
+                        spreadRadius: 4
 
                     )
                   ],
@@ -57,72 +57,72 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
               ),
             ],
           ),
-        ),
-        Text.rich(
-          TextSpan(
+          Text.rich(
+            TextSpan(
+              children: [
+                TextSpan(
+                  text: "Weekend",
+                ),
+                TextSpan(
+                  text: "Escape to",
+                ),
+              ],
+            )
+          ),
+          Row(
             children: [
-              TextSpan(
-                text: "Weekend",
+              Container(
+                height: 42,
+                width: 42,
+                decoration: BoxDecoration(
+                  color: Colors.green,
+                ),
               ),
-              TextSpan(
-                text: "Escape to",
+              Text("Beautiful Bali"),
+
+            ],
+          ),
+          Row(
+            children: [
+              Container(
+                height: 42,
+                width: 120,
+                child: Placeholder(),
               ),
+              Text("3 traveler")
+
+            ],
+          ),
+          Divider(),
+          Column(
+            spacing: 12,
+            children: [
+              Row(
+                children: [
+                  Text("2 Booking, 2 Locations"),
+                  Spacer(),
+                  Text("Timeline"),
+                  Icon(Icons.keyboard_arrow_down)
+                ],
+              ),
+              Container(
+                height: 120,
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                ),
+              ),
+              Container(
+                height: 120,
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                ),
+              )
             ],
           )
-        ),
-        Row(
-          children: [
-            Container(
-              height: 42,
-              width: 42,
-              decoration: BoxDecoration(
-                color: Colors.green,
-              ),
-            ),
-            Text("Beautiful Bali"),
-
-          ],
-        ),
-        Row(
-          children: [
-            Container(
-              height: 42,
-              width: 120,
-              child: Placeholder(),
-            ),
-            Text("3 traveler")
-
-          ],
-        ),
-        Divider(),
-        Column(
-          spacing: 12,
-          children: [
-            Row(
-              children: [
-                Text("2 Booking, 2 Locations"),
-                Spacer(),
-                Text("Timeline"),
-                Icon(Icons.keyboard_arrow_down)
-              ],
-            ),
-            Container(
-              height: 120,
-              decoration: BoxDecoration(
-                color: Colors.white,
-              ),
-            ),
-            Container(
-              height: 120,
-              decoration: BoxDecoration(
-                color: Colors.white,
-              ),
-            )
-          ],
-        )
 
 
-      ],
+        ],
+      ),
     );
   }
 }
