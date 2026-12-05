@@ -58,10 +58,7 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
           Text.rich(
             TextSpan(
               children: [
-                TextSpan(
-                  text: "Weekend",
-                  style: TextStyle(fontSize: 32),
-                ),
+                TextSpan(text: "Weekend", style: TextStyle(fontSize: 32)),
                 TextSpan(
                   text: " Escape to",
                   style: TextStyle(
@@ -106,33 +103,42 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
           ),
           Row(
             children: [
-              Container(height: 42, width: 120, child: Stack(
-                children: [
-                  Positioned(
-                    left: 0,
-                    top: 0,
-                    bottom: 0,
-                    child: Container(
-                      width: 100,
-                      decoration: ShapeDecoration(shape: StadiumBorder(
-                        side: BorderSide(
-                          color: Colors.white
-                        )
-
-                      ),color: Colors.black),
+              Container(
+                height: 42,
+                width: 120,
+                child: Stack(
+                  children: [
+                    Positioned(
+                      left: 0,
+                      top: 0,
+                      bottom: 0,
+                      child: Container(
+                        width: 100,
+                        decoration: ShapeDecoration(
+                          shape: StadiumBorder(
+                            side: BorderSide(color: Colors.white),
+                          ),
+                          color: Colors.black,
+                        ),
+                      ),
                     ),
-                  ),
-                  Positioned(
-                    left: 0,
-                    top: 0,
-                    bottom: 0,
-                    child: Container(
-                      width: 100,
-                      decoration: ShapeDecoration(shape: StadiumBorder()),
+                    Positioned(
+                      left: 0,
+                      top: 0,
+                      bottom: 0,
+                      child: Container(
+                        width: 100,
+                        decoration: ShapeDecoration(
+                          shape: StadiumBorder(
+                            side: BorderSide(color: Colors.white),
+                          ),
+                          color: Colors.black,
+                        ),
+                      ),
                     ),
-                  ),
-                ],
-              )),
+                  ],
+                ),
+              ),
               Text("3 traveler"),
             ],
           ),
