@@ -58,6 +58,7 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
               children: [
                 TextSpan(text: "Weekend",style: TextStyle(
                   fontSize: 32,
+                  fontWeight: .bold,
                 )),
                 TextSpan(text: "Escape to"),
               ],
