@@ -97,7 +97,7 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
               ),
               Text(
                 "Beautiful Bali",
-                style: TextStyle(fontSize: 32, fontWeight: .bold),
+                style: TextStyle(fontSize: 32,),
               ),
             ],
           ),
