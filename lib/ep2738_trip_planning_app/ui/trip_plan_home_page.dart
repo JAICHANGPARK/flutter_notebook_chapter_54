@@ -176,7 +176,7 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                 children: [
                   Text(
                     "2 Booking, 2 Locations",
-                    style: TextStyle(color: Colors.grey, fontWeight: .w300),
+                    style: TextStyle(color: Colors.grey, fontWeight: .w400),
                   ),
                   Spacer(),
                   Text("Timeline"),
