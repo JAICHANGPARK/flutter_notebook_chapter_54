@@ -95,10 +95,7 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                   ),
                 ),
               ),
-              Text(
-                "Beautiful Bali",
-                style: TextStyle(fontSize: 32,),
-              ),
+              Text("Beautiful Bali", style: TextStyle(fontSize: 32)),
             ],
           ),
           Row(
@@ -153,41 +150,22 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                   ],
                 ),
               ),
-              Text("3 traveler",
-                style: TextStyle(fontSize: 32,),),
+              Text("3 traveler", style: TextStyle(fontSize: 32)),
             ],
           ),
           Gap(12),
           Row(
             spacing: 5,
             children: [
-              Text(
-                "Sunset",
-                style: TextStyle(
-                  fontSize: 20,
-                ),
-              ),
-              Text("at",
-                style: TextStyle(
-                  fontSize: 20,
-                ),),
+              Text("Sunset", style: TextStyle(fontSize: 20)),
+              Text("at", style: TextStyle(fontSize: 20)),
               Container(
                 width: 32,
                 height: 32,
                 decoration: BoxDecoration(color: Colors.white),
               ),
-              Text(
-                "Korea",
-                style: TextStyle(
-                  fontSize: 20,
-                ),
-              ),
-              Text(
-                "before dinner",
-                style: TextStyle(
-                  fontSize: 20,
-                ),
-              ),
+              Text("Korea", style: TextStyle(fontSize: 20)),
+              Text("before dinner", style: TextStyle(fontSize: 20)),
             ],
           ),
           Divider(),
@@ -196,7 +174,10 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
             children: [
               Row(
                 children: [
-                  Text("2 Booking, 2 Locations"),
+                  Text(
+                    "2 Booking, 2 Locations",
+                    style: TextStyle(color: Colors.grey, fontWeight: .w300),
+                  ),
                   Spacer(),
                   Text("Timeline"),
                   Icon(Icons.keyboard_arrow_down),
