@@ -60,7 +60,7 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
               children: [
                 TextSpan(
                   text: "Weekend",
-                  style: TextStyle(fontSize: 32, fontWeight: .bold),
+                  style: TextStyle(fontSize: 32),
                 ),
                 TextSpan(
                   text: " Escape to",
@@ -80,22 +80,27 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                 height: 42,
                 width: 42,
                 decoration: BoxDecoration(
-                  color: Colors.green,
+                  color: Colors.white,
+                  borderRadius: .circular(12),
                   boxShadow: [
                     BoxShadow(
                       color: Colors.black.withValues(alpha: .15),
                       blurRadius: 4,
+                      spreadRadius: 1,
                     ),
                   ],
+                ),
+                padding: .all(2),
+                child: Container(
+                  decoration: BoxDecoration(
+                    borderRadius: .circular(12),
+                    color: Colors.black,
+                  ),
                 ),
               ),
               Text(
                 "Beautiful Bali",
-                style: TextStyle(
-                  fontSize: 32,
-                  fontWeight: .bold,
-                  color: Colors.grey,
-                ),
+                style: TextStyle(fontSize: 32, fontWeight: .bold),
               ),
             ],
           ),
