@@ -113,7 +113,7 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                       top: 0,
                       bottom: 0,
                       child: Container(
-                        width: 100,
+                        width: 62,
                         decoration: ShapeDecoration(
                           shape: StadiumBorder(
                             side: BorderSide(color: Colors.white),
@@ -123,11 +123,25 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                       ),
                     ),
                     Positioned(
-                      left: 0,
+                      left: 24,
                       top: 0,
                       bottom: 0,
                       child: Container(
-                        width: 100,
+                        width: 62,
+                        decoration: ShapeDecoration(
+                          shape: StadiumBorder(
+                            side: BorderSide(color: Colors.white),
+                          ),
+                          color: Colors.black,
+                        ),
+                      ),
+                    ),
+                    Positioned(
+                      left: 48,
+                      top: 0,
+                      bottom: 0,
+                      child: Container(
+                        width: 62,
                         decoration: ShapeDecoration(
                           shape: StadiumBorder(
                             side: BorderSide(color: Colors.white),
