@@ -157,6 +157,26 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                 style: TextStyle(fontSize: 32,),),
             ],
           ),
+          Gap(12),
+          Row(
+            children: [
+              Text(
+                "Sunset"
+              ),
+              Text("at"),
+              Container(
+                width: 32,
+                height: 32,
+                decoration: BoxDecoration(color: Colors.white),
+              ),
+              Text(
+                  "Korea",
+              ),
+              Text(
+                "before dinner",
+              ),
+            ],
+          ),
           Divider(),
           Column(
             spacing: 12,
