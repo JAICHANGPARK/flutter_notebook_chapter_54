@@ -56,11 +56,15 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
           Text.rich(
             TextSpan(
               children: [
-                TextSpan(text: "Weekend",style: TextStyle(
+                TextSpan(text: "Weekend", style: TextStyle(
                   fontSize: 32,
                   fontWeight: .bold,
                 )),
-                TextSpan(text: "Escape to"),
+                TextSpan(text: " Escape to", style: TextStyle(
+                  fontSize: 32,
+                  fontWeight: .w300,
+                  color: Colors.grey,
+                )),
               ],
             ),
           ),
