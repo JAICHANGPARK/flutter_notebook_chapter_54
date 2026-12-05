@@ -89,7 +89,12 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                   ],
                 ),
               ),
-              Text("Beautiful Bali"),
+              Text("Beautiful Bali",
+                style: TextStyle(
+                  fontSize: 32,
+                  fontWeight: .w300,
+                  color: Colors.grey,
+                ),),
             ],
           ),
           Row(
