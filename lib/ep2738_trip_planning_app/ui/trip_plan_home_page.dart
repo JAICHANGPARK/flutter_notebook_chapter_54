@@ -1,3 +1,4 @@
+import 'package:gap/gap.dart';
 import 'package:material_ui/material_ui.dart';
 
 class TripPlanHomePage extends StatefulWidget {
@@ -53,6 +54,7 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
               ),
             ],
           ),
+          Gap(12),
           Text.rich(
             TextSpan(
               children: [
@@ -69,11 +71,18 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
             ),
           ),
           Row(
+            spacing: 12,
             children: [
               Container(
                 height: 42,
                 width: 42,
-                decoration: BoxDecoration(color: Colors.green),
+                decoration: BoxDecoration(color: Colors.green,
+                boxShadow: [
+                  BoxShadow(
+                    color: Colors.black.withValues(alpha: .15),
+                    blurRadius: 4,
+                  )
+                ],),
               ),
               Text("Beautiful Bali"),
             ],
