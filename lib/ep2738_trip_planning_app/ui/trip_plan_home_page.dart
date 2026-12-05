@@ -159,6 +159,7 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
           ),
           Gap(12),
           Row(
+            spacing: 5,
             children: [
               Text(
                 "Sunset"
