@@ -190,10 +190,18 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                 child: Row(
                   children: [
                     Expanded(child: Column(
+                      crossAxisAlignment: .start,
                       children: [
-                        
+
                       ],
-                    ))
+                    )),
+                    Container(
+                      width: 100,
+                      height: 80,
+                      decoration: ShapeDecoration(shape: RoundedSuperellipseBorder(
+                        borderRadius: .circular(16)
+                      )),
+                    )
                   ],
                 ),
               ),
