@@ -185,7 +185,17 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
               ),
               Container(
                 height: 120,
-                decoration: BoxDecoration(color: Colors.white),
+                decoration: BoxDecoration(color: Colors.white,
+                borderRadius: BorderRadius.circular(16),),
+                child: Row(
+                  children: [
+                    Expanded(child: Column(
+                      children: [
+                        
+                      ],
+                    ))
+                  ],
+                ),
               ),
               Container(
                 height: 120,
