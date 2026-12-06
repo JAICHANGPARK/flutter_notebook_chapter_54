@@ -192,6 +192,8 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                   children: [
                     Expanded(child: Column(
                       crossAxisAlignment: .start,
+                      mainAxisAlignment: .center,
+                      spacing: 4,
                       children: [
                         Text("Fri @ 7:30pm"),
                         Text("Surf Spot Point"),
