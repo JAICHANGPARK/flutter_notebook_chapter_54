@@ -259,14 +259,21 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                               Container(
                                 decoration: ShapeDecoration(
                                   shape: StadiumBorder(),
-                                  color: Colors.green,
+                                  color: Colors.green[100],
                                 ),
                                 child: Row(
+
                                   children: [
                                     CircleAvatar(
                                       radius: 10,
+                                      backgroundColor: Colors.lightGreen,
                                     ),
-                                    Text("Booking")
+                                    Padding(
+                                      padding: const EdgeInsets.symmetric(horizontal: 6),
+                                      child: Text("Booking",style: TextStyle(
+                                        fontSize: 10,
+                                      ),),
+                                    )
                                   ],
                                 ),
                               ),
