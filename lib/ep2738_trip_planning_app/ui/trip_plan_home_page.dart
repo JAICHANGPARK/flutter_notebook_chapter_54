@@ -228,7 +228,57 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
               ),
               Container(
                 height: 120,
-                decoration: BoxDecoration(color: Colors.white),
+                padding: .symmetric(horizontal: 16),
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(16),
+                ),
+                child: Row(
+                  children: [
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: .start,
+                        mainAxisAlignment: .center,
+                        spacing: 4,
+                        children: [
+                          Text(
+                            "Fri @ 7:30pm",
+                            style: TextStyle(color: Colors.grey),
+                          ),
+                          Text(
+                            "Surf Spot Point",
+                            style: TextStyle(fontSize: 20, fontWeight: .bold),
+                          ),
+                          Row(
+                            children: [
+                              Text(
+                                "Busan, Korea",
+                                style: TextStyle(color: Colors.grey),
+                              ),
+                              Container(
+                                decoration: ShapeDecoration(
+                                  shape: StadiumBorder(),
+
+                                  color: Colors.green,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ],
+                      ),
+                    ),
+                    Container(
+                      width: 100,
+                      height: 90,
+                      decoration: ShapeDecoration(
+                        shape: RoundedSuperellipseBorder(
+                          borderRadius: .circular(16),
+                        ),
+                        color: Colors.blue,
+                      ),
+                    ),
+                  ],
+                ),
               ),
             ],
           ),
