@@ -185,6 +185,7 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
               ),
               Container(
                 height: 120,
+                padding: .symmetric(horizontal: 16),
                 decoration: BoxDecoration(color: Colors.white,
                 borderRadius: BorderRadius.circular(16),),
                 child: Row(
@@ -197,10 +198,13 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                     )),
                     Container(
                       width: 100,
-                      height: 80,
+                      height: 90,
                       decoration: ShapeDecoration(shape: RoundedSuperellipseBorder(
-                        borderRadius: .circular(16)
-                      )),
+                        borderRadius: .circular(16),
+
+                      ),
+                      color: Colors.blue,
+                      ),
                     )
                   ],
                 ),
