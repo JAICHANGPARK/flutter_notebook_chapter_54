@@ -250,6 +250,7 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                             style: TextStyle(fontSize: 20, fontWeight: .bold),
                           ),
                           Row(
+                            spacing: 8,
                             children: [
                               Text(
                                 "Busan, Korea",
@@ -263,7 +264,7 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                                 child: Row(
                                   children: [
                                     CircleAvatar(
-                                      radius: 12,
+                                      radius: 10,
                                     ),
                                     Text("Booking")
                                   ],
