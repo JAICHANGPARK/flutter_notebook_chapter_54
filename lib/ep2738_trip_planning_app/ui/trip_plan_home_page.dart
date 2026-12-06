@@ -262,7 +262,9 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                                 ),
                                 child: Row(
                                   children: [
-                                    CircleAvatar(),
+                                    CircleAvatar(
+                                      radius: 12,
+                                    ),
                                     Text("Booking")
                                   ],
                                 ),
