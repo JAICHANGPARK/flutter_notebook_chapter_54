@@ -194,7 +194,9 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                       crossAxisAlignment: .start,
                       children: [
                         Text("Fri @ 7:30pm"),
-                        
+                        Text("Surf Spot Point"),
+                        Text("Busan, Korea")
+
 
                       ],
                     )),
