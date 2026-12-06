@@ -198,16 +198,18 @@ class _TripPlanHomePageState extends State<TripPlanHomePage> {
                         mainAxisAlignment: .center,
                         spacing: 4,
                         children: [
-                          Text("Fri @ 7:30pm",style: TextStyle(
-                              color: Colors.grey
-                          ),),
+                          Text(
+                            "Fri @ 7:30pm",
+                            style: TextStyle(color: Colors.grey),
+                          ),
                           Text(
                             "Surf Spot Point",
                             style: TextStyle(fontSize: 20, fontWeight: .bold),
                           ),
-                          Text("Busan, Korea",style: TextStyle(
-                            color: Colors.grey
-                          ),),
+                          Text(
+                            "Busan, Korea",
+                            style: TextStyle(color: Colors.grey),
+                          ),
                         ],
                       ),
                     ),
