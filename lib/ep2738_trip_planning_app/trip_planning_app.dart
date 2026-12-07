@@ -7,8 +7,6 @@ class TripPlanningApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      home: TripPlanningMainPage(),
-    );
+    return MaterialApp(home: TripPlanningMainPage());
   }
 }
