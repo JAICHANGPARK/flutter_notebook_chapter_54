@@ -1,3 +1,5 @@
+import 'dart:ui';
+
 import 'package:flutter_notebook_chapter_54/ep2738_trip_planning_app/ui/trip_plan_chat_page.dart';
 import 'package:flutter_notebook_chapter_54/ep2738_trip_planning_app/ui/trip_plan_home_page.dart';
 import 'package:material_ui/material_ui.dart';
@@ -28,11 +30,18 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
             ),
             Positioned(
               bottom: 0,
-
               left: 0,
               right: 0,
-              child: Container(
-                height: 100,
+              child: ClipRect(
+                child: BackdropFilter(
+                    filter: ImageFilter.blur(
+                      sigmaX: 4,
+                      sigmaY: 3,
+                    ),
+                  child: Container(
+                    height: 200,
+                  ),
+                ),
               ),),
             Positioned(
               left: 24,
