@@ -13,6 +13,7 @@ class _TripPlanChatPageState extends State<TripPlanChatPage> {
     return Padding(
       padding: const EdgeInsets.all(16.0),
       child: Column(
+        crossAxisAlignment: .start,
         spacing: 16,
         children: [
           Row(
@@ -53,10 +54,12 @@ class _TripPlanChatPageState extends State<TripPlanChatPage> {
               ),
             ],
           ),
-          Text("Chat", style: TextStyle(
-            fontWeight: .bold,
-            fontSize: 32,
-          ),)
+          Text("Chat", style: TextStyle(fontWeight: .bold, fontSize: 32)),
+          Expanded(child: ListView.builder(itemBuilder: (context, index){
+            return Container(
+              child: Placeholder(),
+            );
+          },))
         ],
       ),
     );
