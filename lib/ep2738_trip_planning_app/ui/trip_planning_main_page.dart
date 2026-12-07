@@ -99,7 +99,11 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
 
                           Expanded(
                             child: GestureDetector(
-                              onTap: (){},
+                              onTap: () {
+                                setState(() {
+                                  pageNum = 1;
+                                });
+                              },
                               child: Container(
                                 height: 52,
                                 decoration: ShapeDecoration(
