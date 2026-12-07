@@ -21,6 +21,7 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
           children: [
             Positioned.fill(
               child: IndexedStack(
+                index: pageNum,
                 children: [TripPlanHomePage(), TripPlanChatPage()],
               ),
             ),
