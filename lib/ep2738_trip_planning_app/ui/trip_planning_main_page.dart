@@ -11,6 +11,7 @@ class TripPlanningMainPage extends StatefulWidget {
 
 class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
   int pageNum = 0;
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -81,10 +82,10 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                         children: [
                           Expanded(
                             child: GestureDetector(
-                              onTap: (){
+                              onTap: () {
                                 setState(() {
-
-                                                                });
+                                  pageNum = 0;
+                                });
                               },
                               child: Container(
                                 decoration: ShapeDecoration(
