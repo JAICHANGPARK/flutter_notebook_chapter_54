@@ -10,6 +10,7 @@ class TripPlanningMainPage extends StatefulWidget {
 }
 
 class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
+  int pageNum = 0;
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -79,12 +80,19 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                       child: Row(
                         children: [
                           Expanded(
-                            child: Container(
-                              decoration: ShapeDecoration(
-                                shape: StadiumBorder(),
-                                // color: Colors.grey[100],
+                            child: GestureDetector(
+                              onTap: (){
+                                setState(() {
+
+                                                                });
+                              },
+                              child: Container(
+                                decoration: ShapeDecoration(
+                                  shape: StadiumBorder(),
+                                  // color: Colors.grey[100],
+                                ),
+                                child: Icon(Icons.chat_bubble_outline),
                               ),
-                              child: Icon(Icons.chat_bubble_outline),
                             ),
                           ),
 
