@@ -19,21 +19,33 @@ class _TripPlanChatPageState extends State<TripPlanChatPage> {
                 shape: StadiumBorder(),
                 color: Colors.white,
                 shadows: [
-                  BoxShadow(color: Colors.black.withValues(alpha: .1), blurRadius: 8, spreadRadius: 2),
-
+                  BoxShadow(
+                    color: Colors.black.withValues(alpha: .1),
+                    blurRadius: 8,
+                    spreadRadius: 2,
+                  ),
                 ],
-
               ),
               padding: .symmetric(horizontal: 12, vertical: 6),
               child: Row(
                 spacing: 4,
-                children: [
-                  Icon(Icons.notifications),
-                  Text("2"),
-
+                children: [Icon(Icons.notifications), Text("2")],
+              ),
+            ),
+            Container(
+              decoration: ShapeDecoration(
+                shape: StadiumBorder(),
+                color: Colors.white,
+                shadows: [
+                  BoxShadow(
+                    color: Colors.black.withValues(alpha: .1),
+                    blurRadius: 8,
+                    spreadRadius: 2,
+                  ),
                 ],
               ),
-
+              padding: .symmetric(horizontal: 6, vertical: 6),
+              child: Icon(Icons.menu),
             ),
           ],
         ),
