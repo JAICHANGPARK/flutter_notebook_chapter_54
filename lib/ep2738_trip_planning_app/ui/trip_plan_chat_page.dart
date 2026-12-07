@@ -13,8 +13,10 @@ class _TripPlanChatPageState extends State<TripPlanChatPage> {
     return Padding(
       padding: const EdgeInsets.all(16.0),
       child: Column(
+        spacing: 16,
         children: [
           Row(
+            mainAxisAlignment: .spaceBetween,
             children: [
               Container(
                 decoration: ShapeDecoration(
@@ -51,6 +53,10 @@ class _TripPlanChatPageState extends State<TripPlanChatPage> {
               ),
             ],
           ),
+          Text("Chat", style: TextStyle(
+            fontWeight: .bold,
+            fontSize: 32,
+          ),)
         ],
       ),
     );
