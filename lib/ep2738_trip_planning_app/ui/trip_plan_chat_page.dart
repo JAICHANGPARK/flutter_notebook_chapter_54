@@ -24,7 +24,9 @@ class _TripPlanChatPageState extends State<TripPlanChatPage> {
                 ],
 
               ),
+              padding: .symmetric(horizontal: 12, vertical: 6),
               child: Row(
+                spacing: 4,
                 children: [
                   Icon(Icons.notifications),
                   Text("2"),
