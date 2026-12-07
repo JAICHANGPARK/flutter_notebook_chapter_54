@@ -88,6 +88,7 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                                 });
                               },
                               child: Container(
+                                height: 52,
                                 decoration: ShapeDecoration(
                                   shape: StadiumBorder(),
                                   color: pageNum == 0 ? Colors.grey[100] : Colors.transparent,
@@ -108,7 +109,7 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                                 height: 52,
                                 decoration: ShapeDecoration(
                                   shape: StadiumBorder(),
-                                  color: Colors.grey[100],
+                                  color: pageNum == 1 ? Colors.grey[100] : Colors.transparent,
                                 ),
                                 child: Icon(Icons.timer_outlined),
                               ),
