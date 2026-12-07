@@ -33,8 +33,8 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
               left: 0,
               right: 0,
               child: switch (pageNum) {
-                0 => SizedBox.shrink(),
-                1 => ClipRect(
+                1 => SizedBox.shrink(),
+                0 => ClipRect(
                   child: BackdropFilter(
                     filter: ImageFilter.blur(sigmaX: 4, sigmaY: 3),
                     child: Container(height: 220),
