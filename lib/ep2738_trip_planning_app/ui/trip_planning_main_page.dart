@@ -22,7 +22,7 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
             Positioned.fill(
               child: IndexedStack(
                 index: pageNum,
-                children: [TripPlanHomePage(), TripPlanChatPage()],
+                children: [ TripPlanChatPage(), TripPlanHomePage(),],
               ),
             ),
             Positioned(
@@ -92,7 +92,9 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                                 height: 52,
                                 decoration: ShapeDecoration(
                                   shape: StadiumBorder(),
-                                  color: pageNum == 0 ? Colors.grey[100] : Colors.transparent,
+                                  color: pageNum == 0
+                                      ? Colors.grey[100]
+                                      : Colors.transparent,
                                 ),
                                 child: Icon(Icons.chat_bubble_outline),
                               ),
@@ -110,7 +112,9 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                                 height: 52,
                                 decoration: ShapeDecoration(
                                   shape: StadiumBorder(),
-                                  color: pageNum == 1 ? Colors.grey[100] : Colors.transparent,
+                                  color: pageNum == 1
+                                      ? Colors.grey[100]
+                                      : Colors.transparent,
                                 ),
                                 child: Icon(Icons.timer_outlined),
                               ),
