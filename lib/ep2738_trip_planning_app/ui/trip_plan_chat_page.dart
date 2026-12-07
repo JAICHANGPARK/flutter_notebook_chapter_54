@@ -10,8 +10,25 @@ class TripPlanChatPage extends StatefulWidget {
 class _TripPlanChatPageState extends State<TripPlanChatPage> {
   @override
   Widget build(BuildContext context) {
-    return  Column(
-      children: [Placeholder()],
+    return Column(
+      children: [
+        Row(
+          children: [
+            Container(
+              decoration: ShapeDecoration(
+                shape: StadiumBorder(),
+                color: Colors.white,
+                shadows: [
+                  BoxShadow(color: Colors.black.withValues(alpha: .1), blurRadius: 8, spreadRadius: 2),
+
+                ],
+
+              ),
+
+            ),
+          ],
+        ),
+      ],
     );
   }
 }
