@@ -90,7 +90,7 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                               child: Container(
                                 decoration: ShapeDecoration(
                                   shape: StadiumBorder(),
-                                  // color: Colors.grey[100],
+                                  color: pageNum == 0 ? Colors.grey[100] : Colors.transparent,
                                 ),
                                 child: Icon(Icons.chat_bubble_outline),
                               ),
