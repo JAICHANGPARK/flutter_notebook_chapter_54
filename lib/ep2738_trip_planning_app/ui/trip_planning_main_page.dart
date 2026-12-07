@@ -25,28 +25,29 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
             Positioned.fill(
               child: IndexedStack(
                 index: pageNum,
-                children: [ TripPlanChatPage(), TripPlanHomePage(),],
+                children: [TripPlanChatPage(), TripPlanHomePage()],
               ),
             ),
             Positioned(
               bottom: 0,
               left: 0,
               right: 0,
-              child: ClipRect(
-                child: BackdropFilter(
-                    filter: ImageFilter.blur(
-                      sigmaX: 4,
-                      sigmaY: 3,
-                    ),
-                  child: Container(
-                    height: 200,
+              child: switch (pageNum) {
+                0 => SizedBox.shrink(),
+                1 => ClipRect(
+                  child: BackdropFilter(
+                    filter: ImageFilter.blur(sigmaX: 4, sigmaY: 3),
+                    child: Container(height: 220),
                   ),
                 ),
-              ),),
+                // TODO: Handle this case.
+                int() => throw UnimplementedError(),
+              },
+            ),
             Positioned(
               left: 24,
               right: 24,
-              bottom: 12,
+              bottom: 32,
               child: Container(
                 height: 62,
                 child: Row(
