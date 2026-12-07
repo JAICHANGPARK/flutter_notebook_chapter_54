@@ -57,6 +57,8 @@ class _TripPlanChatPageState extends State<TripPlanChatPage> {
           Text("Chat", style: TextStyle(fontWeight: .bold, fontSize: 32)),
           Expanded(child: ListView.builder(itemBuilder: (context, index){
             return Container(
+              height: 64,
+              margin: .only(bottom: 16),
               child: Placeholder(),
             );
           },))
