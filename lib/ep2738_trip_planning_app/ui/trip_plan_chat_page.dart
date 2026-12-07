@@ -24,6 +24,13 @@ class _TripPlanChatPageState extends State<TripPlanChatPage> {
                 ],
 
               ),
+              child: Row(
+                children: [
+                  Icon(Icons.notifications),
+                  Text("2"),
+
+                ],
+              ),
 
             ),
           ],
