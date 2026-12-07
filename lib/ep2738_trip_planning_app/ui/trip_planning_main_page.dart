@@ -98,13 +98,16 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                           ),
 
                           Expanded(
-                            child: Container(
-                              height: 52,
-                              decoration: ShapeDecoration(
-                                shape: StadiumBorder(),
-                                color: Colors.grey[100],
+                            child: GestureDetector(
+                              onTap: (){},
+                              child: Container(
+                                height: 52,
+                                decoration: ShapeDecoration(
+                                  shape: StadiumBorder(),
+                                  color: Colors.grey[100],
+                                ),
+                                child: Icon(Icons.timer_outlined),
                               ),
-                              child: Icon(Icons.timer_outlined),
                             ),
                           ),
                         ],
