@@ -17,6 +17,7 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
     return Scaffold(
       backgroundColor: .fromRGBO(242, 242, 242, 1),
       body: SafeArea(
+        bottom: false,
         child: Stack(
           children: [
             Positioned.fill(
@@ -25,6 +26,14 @@ class _TripPlanningMainPageState extends State<TripPlanningMainPage> {
                 children: [ TripPlanChatPage(), TripPlanHomePage(),],
               ),
             ),
+            Positioned(
+              bottom: 0,
+
+              left: 0,
+              right: 0,
+              child: Container(
+                height: 100,
+              ),),
             Positioned(
               left: 24,
               right: 24,
