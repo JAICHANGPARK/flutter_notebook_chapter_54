@@ -92,15 +92,20 @@ class _TripPlanChatPageState extends State<TripPlanChatPage> {
                           child: Container(
                             height: 42,
                             width: 42,
-                            decoration: BoxDecoration(
-                              color: Colors.black,
+                            decoration: BoxDecoration(color: Colors.black,
+                            borderRadius: .circular(12)
+                            ),
+                            padding: .all(1),
+                            child: Container(
+
+                              decoration: BoxDecoration(
+                                color: Colors.white
+                              ),
                             ),
                           ),
                         ),
                       ),
-                      Align(
-                          alignment: .topCenter,
-                          child: Text("9:12AM"))
+                      Align(alignment: .topCenter, child: Text("9:12AM")),
                     ],
                   ),
                 );
