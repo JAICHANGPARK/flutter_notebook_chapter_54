@@ -101,7 +101,8 @@ class _TripPlanChatPageState extends State<TripPlanChatPage> {
                             child: Container(
 
                               decoration: BoxDecoration(
-                                  color: Colors.white
+                                  color: Colors.white,
+                                  borderRadius: .circular(12)
                               ),
                             ),
                           ),
