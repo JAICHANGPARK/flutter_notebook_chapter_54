@@ -59,7 +59,7 @@ class _TripPlanChatPageState extends State<TripPlanChatPage> {
             child: ListView.builder(
               itemBuilder: (context, index) {
                 return Container(
-                  height: 64,
+                  height: 60,
                   margin: .only(bottom: 16),
                   child: Row(
                     spacing: 12,
@@ -86,6 +86,13 @@ class _TripPlanChatPageState extends State<TripPlanChatPage> {
                           ],
                         ),
                       ),
+                      Container(
+                        width: 120,
+                        child: Placeholder(),
+                      ),
+                      Align(
+                          alignment: .topCenter,
+                          child: Text("9:12AM"))
                     ],
                   ),
                 );
