@@ -61,7 +61,14 @@ class _TripPlanChatPageState extends State<TripPlanChatPage> {
                 return Container(
                   height: 64,
                   margin: .only(bottom: 16),
-                  child: Row(children: []),
+                  child: Row(children: [
+                    CircleAvatar(
+                      radius: 26,
+                    ),
+                    Expanded(child: Column(children: [
+                      
+                    ],))
+                  ]),
                 );
               },
             ),
