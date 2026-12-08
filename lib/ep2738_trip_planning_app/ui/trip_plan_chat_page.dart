@@ -62,20 +62,20 @@ class _TripPlanChatPageState extends State<TripPlanChatPage> {
                   height: 64,
                   margin: .only(bottom: 16),
                   child: Row(
+                    spacing: 12,
 
-                      children: [
-
-                    CircleAvatar(
-                      radius: 26,
-                    ),
-                    Expanded(child: Column(
-                      mainAxisAlignment: .center,
-                      crossAxisAlignment: .start,
-                      children: [
-                        Text("Move"),
-                        Text("Your Seoul is ready"),
-                    ],))
-                  ]),
+                    children: [
+                      CircleAvatar(radius: 26),
+                      Expanded(
+                        child: Column(
+                          spacing: 4,
+                          mainAxisAlignment: .center,
+                          crossAxisAlignment: .start,
+                          children: [Text("Move"), Text("Your Seoul is ready")],
+                        ),
+                      ),
+                    ],
+                  ),
                 );
               },
             ),
