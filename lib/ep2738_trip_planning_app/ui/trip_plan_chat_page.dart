@@ -71,10 +71,19 @@ class _TripPlanChatPageState extends State<TripPlanChatPage> {
                           spacing: 4,
                           mainAxisAlignment: .center,
                           crossAxisAlignment: .start,
-                          children: [Text("Move",style: TextStyle(
-                            fontWeight: .bold,
-                            fontSize: 16,
-                          ),), Text("Your Seoul is ready")],
+                          children: [
+                            Text(
+                              "Move",
+                              style: TextStyle(fontWeight: .bold, fontSize: 16),
+                            ),
+                            Text(
+                              "Your Seoul is ready",
+                              style: TextStyle(
+                                fontSize: 13,
+                                color: Colors.grey,
+                              ),
+                            ),
+                          ],
                         ),
                       ),
                     ],
