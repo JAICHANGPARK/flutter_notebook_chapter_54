@@ -88,7 +88,15 @@ class _TripPlanChatPageState extends State<TripPlanChatPage> {
                       ),
                       Container(
                         width: 120,
-                        child: Placeholder(),
+                        child: Center(
+                          child: Container(
+                            height: 42,
+                            width: 42,
+                            decoration: BoxDecoration(
+                              color: Colors.black,
+                            ),
+                          ),
+                        ),
                       ),
                       Align(
                           alignment: .topCenter,
