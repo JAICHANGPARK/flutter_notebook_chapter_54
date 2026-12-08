@@ -93,16 +93,24 @@ class _TripPlanChatPageState extends State<TripPlanChatPage> {
                             height: 42,
                             width: 42,
                             clipBehavior: .antiAlias,
-                            decoration: BoxDecoration(color: Colors.black,
-                                borderRadius: .circular(12)
+                            decoration: BoxDecoration(
+                              color: Colors.black,
+                              borderRadius: .circular(12),
+                              boxShadow: [
+                                BoxShadow(
+                                  color: Colors.black.withValues(alpha: .1),
+                                  spreadRadius: 4,
+                                  blurRadius: 12,
+                                  offset: Offset(0, 6)
+                                )
+                              ],
                             ),
-
                             padding: .all(1),
                             child: Container(
-
+                              clipBehavior: .antiAlias,
                               decoration: BoxDecoration(
-                                  color: Colors.white,
-                                  borderRadius: .circular(12)
+                                color: Colors.white,
+                                borderRadius: .circular(12),
                               ),
                             ),
                           ),
