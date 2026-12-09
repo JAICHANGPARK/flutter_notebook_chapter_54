@@ -2,6 +2,5 @@ import 'package:flutter_notebook_chapter_54/ep2745_personal_assistant_app/person
 import 'package:material_ui/material_ui.dart';
 
 void main() {
-
   runApp(PersonalAssistantApp());
 }
