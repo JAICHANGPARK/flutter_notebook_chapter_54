@@ -6,7 +6,7 @@
 - Uzzal (AI Product Designer)
 - https://dribbble.com/shots/27956521-MindMate-AI-Personal-Assistant-App-UI-Design
 
-<img src="https://cdn.dribbble.com/userupload/49779314/file/7435f72e401d1c9d306af5d9c3136d7d.jpg?resize=1905x1429&vertical=center" alt=""/>
+<img src="https://cdn.dribbble.com/userupload/49867284/file/be76bb277c8a0b574f988b068d6c183e.png?resize=1905x1429&vertical=center" alt=""/>
 
 
 # EP2738-2744
