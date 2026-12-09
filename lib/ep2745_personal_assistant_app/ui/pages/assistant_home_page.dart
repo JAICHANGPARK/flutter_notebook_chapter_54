@@ -10,6 +10,10 @@ class AssistantHomePage extends StatefulWidget {
 class _AssistantHomePageState extends State<AssistantHomePage> {
   @override
   Widget build(BuildContext context) {
-    return AssistantHomePage();
+    return Stack(
+      children: [
+
+      ],
+    );
   }
 }
