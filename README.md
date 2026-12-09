@@ -2,7 +2,7 @@
 
 # EP2745
 
-- Group Travel Planning & Collaborative Trip Mobile App
+- MindMate – AI Personal Assistant App UI Design
 - Sadekur Rahman (AI Design Engineer)
 - https://dribbble.com/shots/27933073-Group-Travel-Planning-Collaborative-Trip-Mobile-App
 
