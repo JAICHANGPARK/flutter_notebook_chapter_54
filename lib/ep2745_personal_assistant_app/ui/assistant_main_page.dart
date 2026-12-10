@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-
 class AssistantMainPage extends StatefulWidget {
   const new({super.key});
 
