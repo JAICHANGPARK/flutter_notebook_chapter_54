@@ -14,7 +14,7 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
     return Scaffold(
       body: Stack(
         children: [
-          
+
         ],
       ),
     );
