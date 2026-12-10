@@ -5,10 +5,10 @@ class PerfumeShoppingApp extends StatefulWidget {
   const new({super.key});
 
   @override
-  State<PerfuemShoppingApp> createState() => _PerfuemShoppingAppState();
+  State<PerfumeShoppingApp> createState() => _PerfumeShoppingAppState();
 }
 
-class _PerfuemShoppingAppState extends State<PerfuemShoppingApp> {
+class _PerfumeShoppingAppState extends State<PerfumeShoppingApp> {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(home: PerfumeShoppingStartPage());
