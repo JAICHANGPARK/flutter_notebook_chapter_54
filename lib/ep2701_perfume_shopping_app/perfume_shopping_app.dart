@@ -1,9 +1,7 @@
 import 'package:flutter_notebook_chapter_54/ep2701_perfume_shopping_app/ui/perfume_shopping_start_page.dart';
 import 'package:material_ui/material_ui.dart';
-
 class PerfumeShoppingApp extends StatefulWidget {
   const new({super.key});
-
   @override
   State<PerfumeShoppingApp> createState() => _PerfumeShoppingAppState();
 }
