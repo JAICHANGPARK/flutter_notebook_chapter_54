@@ -4,8 +4,6 @@ class MusicApp extends StatelessWidget {
   const new({super.key});
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home: MusicHomePage(),
-
-    );
+    return MaterialApp(home: MusicHomePage(),);
   }
 }
