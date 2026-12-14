@@ -17,17 +17,20 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
           Align(
             alignment: .bottomCenter,
             child: Container(
-              decoration: ShapeDecoration(shape: StadiumBorder(),),
+              decoration: ShapeDecoration(shape: StadiumBorder()),
               child: Row(
                 children: [
                   Container(
-                    decoration: ShapeDecoration(shape: StadiumBorder(),),
-                  )
+                    decoration: ShapeDecoration(shape: StadiumBorder()),
+                  ),
+                  IconButton(onPressed: (){}, icon: Icon(Icons.chat_bubble_outline)),
+                  IconButton(onPressed: (){}, icon: Icon(Icons.chat_bubble_outline)),
+                  IconButton(onPressed: (){}, icon: Icon(Icons.chat_bubble_outline)),
+
                 ],
               ),
             ),
-          )
-
+          ),
         ],
       ),
     );
