@@ -19,6 +19,8 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
             child: Container(
               decoration: ShapeDecoration(shape: StadiumBorder()),
               child: Row(
+                mainAxisAlignment: .center,
+                mainAxisSize: .min,
                 children: [
                   Container(
                     decoration: ShapeDecoration(shape: StadiumBorder()),
