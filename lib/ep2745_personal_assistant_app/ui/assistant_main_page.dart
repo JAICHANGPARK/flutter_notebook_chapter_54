@@ -36,6 +36,8 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
                 mainAxisSize: .min,
                 children: [
                   Container(
+                    height: 52,
+                    padding: .symmetric(horizontal: 16),
                     decoration: ShapeDecoration(
                       shape: StadiumBorder(),
                       gradient: LinearGradient(
