@@ -13,6 +13,13 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
     return Scaffold(
       body: Stack(
         children: [
+          Positioned.fill(child: IndexedStack()),
+          Align(
+            alignment: .bottomCenter,
+            child: Container(
+              decoration: ShapeDecoration(shape: StadiumBorder(),),
+            ),
+          )
 
         ],
       ),
