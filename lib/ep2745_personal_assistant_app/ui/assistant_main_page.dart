@@ -18,7 +18,7 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
             alignment: .bottomCenter,
             child: Container(
               margin: .only(bottom: 32),
-
+              padding: .symmetric(vertical: 6),
               decoration: ShapeDecoration(
                 shape: StadiumBorder(),
                 color: Colors.white,
@@ -36,8 +36,12 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
                 mainAxisSize: .min,
                 children: [
                   Container(
-                    decoration: ShapeDecoration(shape: StadiumBorder()),
+                    decoration: ShapeDecoration(
+                      shape: StadiumBorder(),
+                      gradient: LinearGradient(colors: []),
+                    ),
                     child: Row(
+                      spacing: 4,
                       children: [Icon(Icons.home_filled), Text("Home")],
                     ),
                   ),
