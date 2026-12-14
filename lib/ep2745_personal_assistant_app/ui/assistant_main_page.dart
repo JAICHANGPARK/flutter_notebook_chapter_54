@@ -17,6 +17,8 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
           Align(
             alignment: .bottomCenter,
             child: Container(
+              margin: .only(bottom: 32),
+
               decoration: ShapeDecoration(
                 shape: StadiumBorder(),
                 color: Colors.white,
@@ -29,6 +31,7 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
                 ],
               ),
               child: Row(
+                spacing: 16,
                 mainAxisAlignment: .center,
                 mainAxisSize: .min,
                 children: [
