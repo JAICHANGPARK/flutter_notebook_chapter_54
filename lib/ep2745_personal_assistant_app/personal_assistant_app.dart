@@ -1,3 +1,4 @@
+import 'package:flutter_notebook_chapter_54/ep2745_personal_assistant_app/ui/assistant_main_page.dart';
 import 'package:material_ui/material_ui.dart';
 
 class PersonalAssistantApp extends StatelessWidget {
@@ -5,6 +6,8 @@ class PersonalAssistantApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp();
+    return MaterialApp(
+      home: AssistantMainPage(),
+    );
   }
 }
