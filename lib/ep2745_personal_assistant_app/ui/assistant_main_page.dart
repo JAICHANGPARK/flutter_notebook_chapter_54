@@ -22,10 +22,16 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
                 children: [
                   Container(
                     decoration: ShapeDecoration(shape: StadiumBorder()),
+                    child: Row(
+                      children: [
+                        Icon(Icons.home_filled),
+                        Text("Home"),
+                      ],
+                    ),
                   ),
                   IconButton(onPressed: (){}, icon: Icon(Icons.chat_bubble_outline)),
-                  IconButton(onPressed: (){}, icon: Icon(Icons.chat_bubble_outline)),
-                  IconButton(onPressed: (){}, icon: Icon(Icons.chat_bubble_outline)),
+                  IconButton(onPressed: (){}, icon: Icon(Icons.timer_outlined)),
+                  IconButton(onPressed: (){}, icon: Icon(Icons.person_3_outlined)),
 
                 ],
               ),
