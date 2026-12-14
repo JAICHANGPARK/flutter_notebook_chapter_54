@@ -51,7 +51,10 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
                     ),
                     child: Row(
                       spacing: 4,
-                      children: [Icon(Icons.home_filled), Text("Home")],
+                      children: [
+                        Icon(Icons.home_filled, color: Colors.white),
+                        Text("Home", style: TextStyle(color: Colors.white)),
+                      ],
                     ),
                   ),
                   IconButton(
