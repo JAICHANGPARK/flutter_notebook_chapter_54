@@ -38,7 +38,14 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
                   Container(
                     decoration: ShapeDecoration(
                       shape: StadiumBorder(),
-                      gradient: LinearGradient(colors: []),
+                      gradient: LinearGradient(
+                        begin: .bottomCenter,
+                        end: .topCenter,
+                        colors: [
+                          .fromRGBO(24, 133, 130, 1),
+                          .fromRGBO(31, 147, 188, 1),
+                        ],
+                      ),
                     ),
                     child: Row(
                       spacing: 4,
