@@ -18,7 +18,7 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
             alignment: .bottomCenter,
             child: Container(
               margin: .only(bottom: 32),
-              padding: .symmetric(vertical: 6),
+              padding: .symmetric(vertical: 6, horizontal: 6),
               decoration: ShapeDecoration(
                 shape: StadiumBorder(),
                 color: Colors.white,
