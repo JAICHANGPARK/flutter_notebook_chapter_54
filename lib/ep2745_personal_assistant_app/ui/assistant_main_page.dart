@@ -17,7 +17,17 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
           Align(
             alignment: .bottomCenter,
             child: Container(
-              decoration: ShapeDecoration(shape: StadiumBorder()),
+              decoration: ShapeDecoration(
+                shape: StadiumBorder(),
+                color: Colors.white,
+                shadows: [
+                  BoxShadow(
+                    color: Colors.black.withValues(alpha: .1),
+                    spreadRadius: 10,
+                    blurRadius: 10,
+                  ),
+                ],
+              ),
               child: Row(
                 mainAxisAlignment: .center,
                 mainAxisSize: .min,
@@ -25,16 +35,21 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
                   Container(
                     decoration: ShapeDecoration(shape: StadiumBorder()),
                     child: Row(
-                      children: [
-                        Icon(Icons.home_filled),
-                        Text("Home"),
-                      ],
+                      children: [Icon(Icons.home_filled), Text("Home")],
                     ),
                   ),
-                  IconButton(onPressed: (){}, icon: Icon(Icons.chat_bubble_outline)),
-                  IconButton(onPressed: (){}, icon: Icon(Icons.timer_outlined)),
-                  IconButton(onPressed: (){}, icon: Icon(Icons.person_3_outlined)),
-
+                  IconButton(
+                    onPressed: () {},
+                    icon: Icon(Icons.chat_bubble_outline),
+                  ),
+                  IconButton(
+                    onPressed: () {},
+                    icon: Icon(Icons.timer_outlined),
+                  ),
+                  IconButton(
+                    onPressed: () {},
+                    icon: Icon(Icons.person_3_outlined),
+                  ),
                 ],
               ),
             ),
