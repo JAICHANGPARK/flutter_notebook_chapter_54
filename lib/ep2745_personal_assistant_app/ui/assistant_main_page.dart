@@ -18,6 +18,13 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
             alignment: .bottomCenter,
             child: Container(
               decoration: ShapeDecoration(shape: StadiumBorder(),),
+              child: Row(
+                children: [
+                  Container(
+                    decoration: ShapeDecoration(shape: StadiumBorder(),),
+                  )
+                ],
+              ),
             ),
           )
 
