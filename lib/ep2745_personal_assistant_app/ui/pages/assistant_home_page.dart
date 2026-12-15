@@ -11,9 +11,7 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
   @override
   Widget build(BuildContext context) {
     return Stack(
-      children: [
-
-      ],
+      children: [],
     );
   }
 }
