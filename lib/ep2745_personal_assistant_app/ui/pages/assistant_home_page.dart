@@ -18,9 +18,11 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
               color: Color.fromRGBO(175, 226, 245, 1),
               gradient: RadialGradient(
                 center: .topRight,
+                radius: .7,
                 colors: [
                   .fromRGBO(77, 181, 184, 1),
                   .fromRGBO(114, 190, 214, 1),
+                  .fromRGBO(118, 193, 218, 1),
                   .fromRGBO(195, 232, 247, 1),
                 ],
               ),
@@ -35,14 +37,18 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                   children: [
                     Text("Mate"),
                     Container(
-                        height: 54,
-                        width: 54,
-                        decoration: BoxDecoration(shape: .circle, color: Colors.white,)
+                      height: 54,
+                      width: 54,
+                      decoration: BoxDecoration(
+                        shape: .circle,
+                        color: Colors.white,
+                      ),
                     ),
                     Container(
-                        height: 54,
-                        width: 54,
-                        decoration: BoxDecoration(shape: .circle)),
+                      height: 54,
+                      width: 54,
+                      decoration: BoxDecoration(shape: .circle),
+                    ),
                   ],
                 ),
                 Text("Hello Dream"),
@@ -50,8 +56,11 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                 Text("Easier choices"),
                 Container(
                   height: 52,
-                  decoration: ShapeDecoration(shape: StadiumBorder(),color: Colors.white),
-                )
+                  decoration: ShapeDecoration(
+                    shape: StadiumBorder(),
+                    color: Colors.white,
+                  ),
+                ),
               ],
             ),
           ),
