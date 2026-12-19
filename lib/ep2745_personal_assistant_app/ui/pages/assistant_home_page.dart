@@ -18,34 +18,34 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
             gradient: RadialGradient(colors: [],)
           ),
         )),
-        Positioned.fill(
-          child: Column(
-
-            children: [
-              Row(
-                children: [
-                  Text("Mate"),
-                  Container(
-                      height: 54,
-                      width: 54,
-                      decoration: BoxDecoration(shape: .circle, color: Colors.white,)
-                  ),
-                  Container(
-                      height: 54,
-                      width: 54,
-                      decoration: BoxDecoration(shape: .circle)),
-                ],
-              ),
-              Text("Hello Dream"),
-              Text("Clever tips."),
-              Text("Easier choices"),
-              Container(
-                height: 52,
-                decoration: ShapeDecoration(shape: StadiumBorder(),color: Colors.white),
-              )
-            ],
-          ),
-        ),
+        // Positioned(
+        //   child: Column(
+        //
+        //     children: [
+        //       Row(
+        //         children: [
+        //           Text("Mate"),
+        //           Container(
+        //               height: 54,
+        //               width: 54,
+        //               decoration: BoxDecoration(shape: .circle, color: Colors.white,)
+        //           ),
+        //           Container(
+        //               height: 54,
+        //               width: 54,
+        //               decoration: BoxDecoration(shape: .circle)),
+        //         ],
+        //       ),
+        //       Text("Hello Dream"),
+        //       Text("Clever tips."),
+        //       Text("Easier choices"),
+        //       Container(
+        //         height: 52,
+        //         decoration: ShapeDecoration(shape: StadiumBorder(),color: Colors.white),
+        //       )
+        //     ],
+        //   ),
+        // ),
       ],
     );
   }
