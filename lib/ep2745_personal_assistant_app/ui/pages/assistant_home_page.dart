@@ -38,7 +38,11 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
               ),
               Text("Hello Dream"),
               Text("Clever tips."),
-              Text("Easier choices")
+              Text("Easier choices"),
+              Container(
+                height: 52,
+                decoration: ShapeDecoration(shape: StadiumBorder(),color: Colors.white),
+              )
             ],
           ),
         ),
