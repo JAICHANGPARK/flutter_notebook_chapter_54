@@ -83,7 +83,21 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                     ),
                     child: Column(
                       children: [
-                        
+                        Row(
+                          mainAxisAlignment: .spaceBetween,
+                          children: [
+                            Text("Advisers"),
+                            Container(
+                              child: Row(
+                                children: [
+                                  Text("See all"),
+                                  Icon(Icons.arrow_right_alt)
+                                ],
+                              ),
+                            )
+                          ],
+                        )
+
                       ],
                     ),
                   ),
