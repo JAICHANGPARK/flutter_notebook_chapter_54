@@ -32,6 +32,7 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
         Positioned.fill(
           child: SafeArea(
             child: Column(
+              spacing: 24,
               children: [
                 Padding(
                   padding: const EdgeInsets.all(16.0),
