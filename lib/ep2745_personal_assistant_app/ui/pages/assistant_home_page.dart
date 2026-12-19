@@ -11,7 +11,18 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
   @override
   Widget build(BuildContext context) {
     return Stack(
-      children: [],
+      children: [
+        Positioned.fill(child: Container()),
+        Positioned.fill(child: Column(
+          children: [
+            Row(children: [
+              Text("Mate"),
+              Container(decoration: BoxDecoration(shape: .circle,),)
+            ],)
+
+          ],
+        ),),
+      ],
     );
   }
 }
