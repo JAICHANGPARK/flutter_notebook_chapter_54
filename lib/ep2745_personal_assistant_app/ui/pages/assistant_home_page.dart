@@ -31,6 +31,7 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
         ),
         Positioned.fill(
           child: SafeArea(
+            bottom: false,
             child: Column(
               spacing: 24,
               children: [
