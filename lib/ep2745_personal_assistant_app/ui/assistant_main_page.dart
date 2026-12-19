@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'pages/assistant_home_page.dart';
+
 class AssistantMainPage extends StatefulWidget {
   const new({super.key});
 
@@ -14,7 +16,11 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
       backgroundColor: Colors.white,
       body: Stack(
         children: [
-          Positioned.fill(child: IndexedStack()),
+          Positioned.fill(child: IndexedStack(
+            children: [
+              AssistantHomePage(),
+            ],
+          )),
           Align(
             alignment: .bottomCenter,
             child: Container(
