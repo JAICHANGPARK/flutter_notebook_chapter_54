@@ -81,7 +81,7 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                         topRight: .circular(42),
                       ),
                     ),
-                    padding: .all(24),
+                    padding: .all(20),
                     child: Column(
                       children: [
                         Row(
