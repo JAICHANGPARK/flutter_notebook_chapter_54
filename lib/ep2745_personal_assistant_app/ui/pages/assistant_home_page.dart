@@ -16,9 +16,12 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
           child: Container(
             decoration: BoxDecoration(
               color: Color.fromRGBO(175, 226, 245, 1),
-              gradient: RadialGradient(colors: [.fromRGBO(77, 181, 184, 1),
-                    .fromRGBO(114, 190, 214, 1)
-              ]),
+              gradient: RadialGradient(
+                colors: [
+                  .fromRGBO(77, 181, 184, 1),
+                  .fromRGBO(114, 190, 214, 1),
+                ],
+              ),
             ),
           ),
         ),
