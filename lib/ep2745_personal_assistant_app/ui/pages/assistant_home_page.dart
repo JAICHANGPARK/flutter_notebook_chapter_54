@@ -14,11 +14,13 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
       children: [
         Positioned.fill(child: Container(
           decoration: BoxDecoration(
+            color: Colors.blue,
             gradient: RadialGradient(colors: [],)
           ),
         )),
         Positioned.fill(
           child: Column(
+
             children: [
               Row(
                 children: [
@@ -34,6 +36,9 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                       decoration: BoxDecoration(shape: .circle)),
                 ],
               ),
+              Text("Hello Dream"),
+              Text("Clever tips."),
+              Text("Easier choices")
             ],
           ),
         ),
