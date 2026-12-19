@@ -108,7 +108,11 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                                 SliverGridDelegateWithFixedCrossAxisCount(
                                   crossAxisCount: 2,
                                 ),
-                            itemBuilder: (context, index) {},
+                            itemBuilder: (context, index) {
+                              return Container(
+                                child: Placeholder(),
+                              );
+                            },
                           ),
                         ),
                       ],
