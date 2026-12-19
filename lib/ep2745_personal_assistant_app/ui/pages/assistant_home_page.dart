@@ -12,7 +12,11 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
   Widget build(BuildContext context) {
     return Stack(
       children: [
-        Positioned.fill(child: Container()),
+        Positioned.fill(child: Container(
+          decoration: BoxDecoration(
+            gradient: RadialGradient(colors: [],)
+          ),
+        )),
         Positioned.fill(
           child: Column(
             children: [
@@ -22,7 +26,7 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                   Container(
                       height: 54,
                       width: 54,
-                      decoration: BoxDecoration(shape: .circle)
+                      decoration: BoxDecoration(shape: .circle, color: Colors.white,)
                   ),
                   Container(
                       height: 54,
