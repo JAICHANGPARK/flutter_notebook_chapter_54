@@ -65,9 +65,7 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                       Container(
                         height: 52,
                         decoration: ShapeDecoration(
-                          shape: StadiumBorder(
-
-                          ),
+                          shape: StadiumBorder(),
                           color: Colors.white,
                         ),
                       ),
@@ -76,12 +74,17 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                 ),
                 Expanded(
                   child: Container(
-                    decoration: BoxDecoration(color: Colors.white,
-                    borderRadius: .only(
-                      topLeft: .circular(42),
-                      topRight: .circular(42),
-                    )
-
+                    decoration: BoxDecoration(
+                      color: Colors.white,
+                      borderRadius: .only(
+                        topLeft: .circular(42),
+                        topRight: .circular(42),
+                      ),
+                    ),
+                    child: Column(
+                      children: [
+                        
+                      ],
                     ),
                   ),
                 ),
