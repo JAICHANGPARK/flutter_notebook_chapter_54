@@ -17,42 +17,45 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
             decoration: BoxDecoration(
               color: Color.fromRGBO(175, 226, 245, 1),
               gradient: RadialGradient(
+                center: .topRight,
                 colors: [
                   .fromRGBO(77, 181, 184, 1),
                   .fromRGBO(114, 190, 214, 1),
+                  .fromRGBO(195, 232, 247, 1),
                 ],
               ),
             ),
           ),
         ),
-        // Positioned(
-        //   child: Column(
-        //
-        //     children: [
-        //       Row(
-        //         children: [
-        //           Text("Mate"),
-        //           Container(
-        //               height: 54,
-        //               width: 54,
-        //               decoration: BoxDecoration(shape: .circle, color: Colors.white,)
-        //           ),
-        //           Container(
-        //               height: 54,
-        //               width: 54,
-        //               decoration: BoxDecoration(shape: .circle)),
-        //         ],
-        //       ),
-        //       Text("Hello Dream"),
-        //       Text("Clever tips."),
-        //       Text("Easier choices"),
-        //       Container(
-        //         height: 52,
-        //         decoration: ShapeDecoration(shape: StadiumBorder(),color: Colors.white),
-        //       )
-        //     ],
-        //   ),
-        // ),
+        Positioned.fill(
+          child: SafeArea(
+            child: Column(
+              children: [
+                Row(
+                  children: [
+                    Text("Mate"),
+                    Container(
+                        height: 54,
+                        width: 54,
+                        decoration: BoxDecoration(shape: .circle, color: Colors.white,)
+                    ),
+                    Container(
+                        height: 54,
+                        width: 54,
+                        decoration: BoxDecoration(shape: .circle)),
+                  ],
+                ),
+                Text("Hello Dream"),
+                Text("Clever tips."),
+                Text("Easier choices"),
+                Container(
+                  height: 52,
+                  decoration: ShapeDecoration(shape: StadiumBorder(),color: Colors.white),
+                )
+              ],
+            ),
+          ),
+        ),
       ],
     );
   }
