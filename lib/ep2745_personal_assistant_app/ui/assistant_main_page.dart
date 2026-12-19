@@ -1,3 +1,4 @@
+import 'package:flutter_notebook_chapter_54/ep2745_personal_assistant_app/ui/pages/assistant_profile_page.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'pages/assistant_home_page.dart';
@@ -19,6 +20,9 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
           Positioned.fill(child: IndexedStack(
             children: [
               AssistantHomePage(),
+              Container(),
+              Container(),
+              AssistantProfilePage(),
             ],
           )),
           Align(
