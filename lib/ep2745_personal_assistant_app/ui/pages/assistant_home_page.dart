@@ -88,7 +88,13 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                           children: [
                             Text("Advisers"),
                             Container(
+                              decoration: BoxDecoration(
+                                border: Border(
+                                  bottom: BorderSide()
+                                )
+                              ),
                               child: Row(
+                                spacing: 3,
                                 children: [
                                   Text("See all"),
                                   Icon(Icons.arrow_right_alt)
