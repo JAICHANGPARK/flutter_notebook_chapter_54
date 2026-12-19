@@ -41,17 +41,18 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                       Row(
                         children: [
                           Text("Mate"),
+                          Spacer(),
                           Container(
-                            height: 54,
-                            width: 54,
+                            height: 52,
+                            width: 52,
                             decoration: BoxDecoration(
                               shape: .circle,
                               color: Colors.white,
                             ),
                           ),
                           Container(
-                            height: 54,
-                            width: 54,
+                            height: 52,
+                            width: 52,
                             decoration: BoxDecoration(shape: .circle),
                           ),
                         ],
@@ -68,8 +69,12 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                       ),
                     ],
                   ),
-                )
-
+                ),
+                Expanded(
+                  child: Container(
+                    decoration: BoxDecoration(color: Colors.white),
+                  ),
+                ),
               ],
             ),
           ),
