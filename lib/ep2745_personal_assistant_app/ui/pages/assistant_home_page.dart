@@ -13,15 +13,23 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
     return Stack(
       children: [
         Positioned.fill(child: Container()),
-        Positioned.fill(child: Column(
-          children: [
-            Row(children: [
-              Text("Mate"),
-              Container(decoration: BoxDecoration(shape: .circle,),)
-            ],)
-
-          ],
-        ),),
+        Positioned.fill(
+          child: Column(
+            children: [
+              Row(
+                children: [
+                  Text("Mate"),
+                  Container(
+                      height: 54,
+                      width: 54,
+                      decoration: BoxDecoration(shape: .circle)
+                  ),
+                  Container(decoration: BoxDecoration(shape: .circle)),
+                ],
+              ),
+            ],
+          ),
+        ),
       ],
     );
   }
