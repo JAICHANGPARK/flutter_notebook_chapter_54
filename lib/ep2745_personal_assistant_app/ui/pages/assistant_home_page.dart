@@ -24,7 +24,10 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                       width: 54,
                       decoration: BoxDecoration(shape: .circle)
                   ),
-                  Container(decoration: BoxDecoration(shape: .circle)),
+                  Container(
+                      height: 54,
+                      width: 54,
+                      decoration: BoxDecoration(shape: .circle)),
                 ],
               ),
             ],
