@@ -81,6 +81,7 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                         topRight: .circular(42),
                       ),
                     ),
+                    padding: .all(24),
                     child: Column(
                       children: [
                         Row(
@@ -89,21 +90,27 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                             Text("Advisers"),
                             Container(
                               decoration: BoxDecoration(
-                                border: Border(
-                                  bottom: BorderSide()
-                                )
+                                border: Border(bottom: BorderSide()),
                               ),
                               child: Row(
                                 spacing: 3,
                                 children: [
                                   Text("See all"),
-                                  Icon(Icons.arrow_right_alt)
+                                  Icon(Icons.arrow_right_alt),
                                 ],
                               ),
-                            )
+                            ),
                           ],
-                        )
-
+                        ),
+                        Expanded(
+                          child: GridView.builder(
+                            gridDelegate:
+                                SliverGridDelegateWithFixedCrossAxisCount(
+                                  crossAxisCount: 2,
+                                ),
+                            itemBuilder: (context, index) {},
+                          ),
+                        ),
                       ],
                     ),
                   ),
