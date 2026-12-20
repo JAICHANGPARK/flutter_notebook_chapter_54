@@ -108,19 +108,28 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                         ),
                         padding: .only(left: 16, right: 4, top: 4, bottom: 4),
                         child: Row(
-spacing: 12,
+                          spacing: 12,
                           children: [
                             Icon(Icons.search),
-                            Expanded(child: TextField()),
+                            Expanded(
+                              child: TextField(
+                                decoration: InputDecoration(
+                                  border: .none,
+                                  hintText: "Ask Anything...",
+                                  hintStyle: TextStyle(color: Colors.grey),
+                                ),
+                              ),
+                            ),
                             Container(
                               padding: .all(12),
-                              decoration: BoxDecoration(shape: .circle,
+                              decoration: BoxDecoration(
+                                shape: .circle,
                                 gradient: LinearGradient(
                                   begin: .topCenter,
                                   end: .bottomCenter,
                                   colors: [
-                                        .fromRGBO(31, 145, 182, 1),
-                                        .fromRGBO(25, 136, 140, 1),
+                                    .fromRGBO(31, 145, 182, 1),
+                                    .fromRGBO(25, 136, 140, 1),
                                   ],
                                 ),
                               ),
