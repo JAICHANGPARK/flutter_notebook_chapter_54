@@ -106,11 +106,14 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                           shape: StadiumBorder(),
                           color: Colors.white,
                         ),
+                        padding: .only(left: 16, right: 4, top: 4, bottom: 4),
                         child: Row(
+spacing: 12,
                           children: [
                             Icon(Icons.search),
                             Expanded(child: TextField()),
                             Container(
+                              padding: .all(12),
                               decoration: BoxDecoration(shape: .circle,
                                 gradient: LinearGradient(
                                   begin: .topCenter,
@@ -121,9 +124,11 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                                   ],
                                 ),
                               ),
-                              child: Icon(
-                                Icons.subdirectory_arrow_right,
-                                color: Colors.white,
+                              child: Center(
+                                child: Icon(
+                                  Icons.subdirectory_arrow_right,
+                                  color: Colors.white,
+                                ),
                               ),
                             ),
                           ],
