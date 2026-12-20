@@ -8,7 +8,6 @@
 
 <img src="https://cdn.dribbble.com/userupload/49867284/file/be76bb277c8a0b574f988b068d6c183e.png?resize=1905x1429&vertical=center" alt=""/>
 
-
 # EP2738-2744
 
 - Group Travel Planning & Collaborative Trip Mobile App
