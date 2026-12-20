@@ -42,7 +42,10 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                     children: [
                       Row(
                         children: [
-                          Text("Mate"),
+                          Text("Mate",style: TextStyle(
+                            fontWeight: .bold,
+                            fontSize: 28,
+                          ),),
                           Spacer(),
                           Container(
                             height: 52,
@@ -50,6 +53,11 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                             decoration: BoxDecoration(
                               shape: .circle,
                               color: Colors.white,
+                            ),
+                            child: Center(
+                              child: Badge(
+                                child: Icon(Icons.notifications_active_outlined),
+                              ),
                             ),
                           ),
                           Container(
