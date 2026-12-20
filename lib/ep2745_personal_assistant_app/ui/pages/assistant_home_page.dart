@@ -85,10 +85,21 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                       Text("Hello Dream"),
                       Text(
                         "Clever tips.",
-                        style: TextStyle(fontSize: 24, fontStyle: .italic),
+                        style: TextStyle(
+                          fontSize: 32,
+                          fontStyle: .italic,
+                          fontWeight: .bold,
+                        ),
                       ),
-                      Text("Easier choices",
-                        style: TextStyle(fontSize: 24, fontStyle: .italic),),
+                      Text(
+                        "Easier choices",
+                        style: TextStyle(
+                          fontSize: 32,
+                          fontStyle: .italic,
+                          fontWeight: .bold,
+                        ),
+                      ),
+                      Gap(32),
                       Container(
                         height: 52,
                         decoration: ShapeDecoration(
