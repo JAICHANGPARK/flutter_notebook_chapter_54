@@ -42,10 +42,10 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                     children: [
                       Row(
                         children: [
-                          Text("Mate",style: TextStyle(
-                            fontWeight: .bold,
-                            fontSize: 28,
-                          ),),
+                          Text(
+                            "Mate",
+                            style: TextStyle(fontWeight: .bold, fontSize: 28),
+                          ),
                           Spacer(),
                           Container(
                             height: 52,
@@ -56,17 +56,24 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                             ),
                             child: Center(
                               child: Badge(
-                                child: Icon(Icons.notifications_active_outlined),
+                                child: Icon(
+                                  Icons.notifications_active_outlined,
+                                ),
                               ),
                             ),
                           ),
                           Container(
                             height: 52,
                             width: 52,
-                            decoration: BoxDecoration(shape: .circle,
-                            gradient: LinearGradient(colors: [
-                              .fromRGBO(31, 145, 182, 1),
-                            ],)),
+                            decoration: BoxDecoration(
+                              shape: .circle,
+                              gradient: LinearGradient(
+                                colors: [
+                                  .fromRGBO(31, 145, 182, 1),
+                                  .fromRGBO(25, 136, 140, 1),
+                                ],
+                              ),
+                            ),
                           ),
                         ],
                       ),
@@ -120,9 +127,7 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                                   crossAxisCount: 2,
                                 ),
                             itemBuilder: (context, index) {
-                              return Container(
-                                child: Placeholder(),
-                              );
+                              return Container(child: Placeholder());
                             },
                           ),
                         ),
