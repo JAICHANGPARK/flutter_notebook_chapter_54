@@ -41,6 +41,7 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                     crossAxisAlignment: .start,
                     children: [
                       Row(
+                        spacing: 8,
                         children: [
                           Text(
                             "Mate",
@@ -68,6 +69,8 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                             decoration: BoxDecoration(
                               shape: .circle,
                               gradient: LinearGradient(
+                                begin: .topCenter,
+                                end: .bottomCenter,
                                 colors: [
                                   .fromRGBO(31, 145, 182, 1),
                                   .fromRGBO(25, 136, 140, 1),
