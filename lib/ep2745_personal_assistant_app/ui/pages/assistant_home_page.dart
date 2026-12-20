@@ -1,3 +1,4 @@
+import 'package:gap/gap.dart';
 import 'package:material_ui/material_ui.dart';
 
 class AssistantHomePage extends StatefulWidget {
@@ -80,12 +81,14 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                           ),
                         ],
                       ),
+                      Gap(32),
                       Text("Hello Dream"),
                       Text(
                         "Clever tips.",
                         style: TextStyle(fontSize: 24, fontStyle: .italic),
                       ),
-                      Text("Easier choices"),
+                      Text("Easier choices",
+                        style: TextStyle(fontSize: 24, fontStyle: .italic),),
                       Container(
                         height: 52,
                         decoration: ShapeDecoration(
