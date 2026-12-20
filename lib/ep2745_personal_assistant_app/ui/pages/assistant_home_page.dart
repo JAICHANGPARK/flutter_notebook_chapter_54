@@ -63,7 +63,10 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                           Container(
                             height: 52,
                             width: 52,
-                            decoration: BoxDecoration(shape: .circle),
+                            decoration: BoxDecoration(shape: .circle,
+                            gradient: LinearGradient(colors: [
+                              .fromRGBO(31, 145, 182, 1),
+                            ],)),
                           ),
                         ],
                       ),
