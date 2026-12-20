@@ -101,7 +101,7 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                       ),
                       Gap(32),
                       Container(
-                        height: 52,
+                        height: 54,
                         decoration: ShapeDecoration(
                           shape: StadiumBorder(),
                           color: Colors.white,
@@ -116,7 +116,7 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                                 decoration: InputDecoration(
                                   border: .none,
                                   hintText: "Ask Anything...",
-                                  hintStyle: TextStyle(color: Colors.grey),
+                                  // hintStyle: TextStyle(color: Colors.grey),
                                 ),
                               ),
                             ),
@@ -161,7 +161,10 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                         Row(
                           mainAxisAlignment: .spaceBetween,
                           children: [
-                            Text("Advisers"),
+                            Text(
+                              "Advisers",
+                              style: TextStyle(fontSize: 24, fontWeight: .bold),
+                            ),
                             Container(
                               decoration: BoxDecoration(
                                 border: Border(bottom: BorderSide()),
