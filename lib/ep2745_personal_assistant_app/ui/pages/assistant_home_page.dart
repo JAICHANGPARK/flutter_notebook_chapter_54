@@ -186,12 +186,12 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                                   crossAxisCount: 2,
                                   crossAxisSpacing: 12,
                                   mainAxisSpacing: 12,
-                                  childAspectRatio: 1.3,
+                                  childAspectRatio: 1.25,
                                 ),
 
                             itemBuilder: (context, index) {
                               return Container(
-                                padding: .all(24),
+                                padding: .all(20),
                                 decoration: BoxDecoration(
                                   borderRadius: .circular(24),
                                   color: Colors.white,
@@ -207,14 +207,14 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                                 ),
                                 child: Column(
                                   crossAxisAlignment: .start,
-                                  mainAxisAlignment: .center,
+                                  mainAxisAlignment: .spaceBetween,
                                   spacing: 24,
                                   children: [
                                     Icon(Icons.wallet),
                                     Text(
                                       "Finance Adviser",
                                       style: TextStyle(fontWeight: .bold,
-                                      fontSize: 20,),
+                                      fontSize: 18,),
                                     ),
                                   ],
                                 ),
