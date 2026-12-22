@@ -213,7 +213,8 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                                     Icon(Icons.wallet),
                                     Text(
                                       "Finance Adviser",
-                                      style: TextStyle(fontWeight: .bold),
+                                      style: TextStyle(fontWeight: .bold,
+                                      fontSize: 20,),
                                     ),
                                   ],
                                 ),
