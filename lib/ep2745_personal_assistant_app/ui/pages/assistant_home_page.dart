@@ -187,7 +187,9 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                                 ),
                             itemBuilder: (context, index) {
                               return Container(
-                                decoration: BoxDecoration(),
+                                decoration: BoxDecoration(
+                                  borderRadius: .circular(24),
+                                ),
                                 child: Column(
                                   children: [
                                     Icon(Icons.wallet),
