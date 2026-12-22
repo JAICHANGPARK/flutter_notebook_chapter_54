@@ -184,15 +184,28 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                             gridDelegate:
                                 SliverGridDelegateWithFixedCrossAxisCount(
                                   crossAxisCount: 2,
+                                  crossAxisSpacing: 12,
+                                  mainAxisSpacing: 12,
                                 ),
+
                             itemBuilder: (context, index) {
                               return Container(
-
                                 decoration: BoxDecoration(
                                   borderRadius: .circular(24),
+                                  boxShadow: [
+                                    BoxShadow(
+                                      color: Colors.black.withValues(
+                                        alpha: .05,
+                                      ),
+                                      blurRadius: 10,
+                                      spreadRadius: 5,
+                                    ),
+                                  ],
                                 ),
                                 child: Column(
                                   crossAxisAlignment: .start,
+                                  mainAxisAlignment: .center,
+                                  spacing: 24,
                                   children: [
                                     Icon(Icons.wallet),
                                     Text("Finance Adviser"),
