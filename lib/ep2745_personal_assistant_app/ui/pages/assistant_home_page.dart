@@ -190,6 +190,7 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
 
                             itemBuilder: (context, index) {
                               return Container(
+                                padding: .all(24),
                                 decoration: BoxDecoration(
                                   borderRadius: .circular(24),
                                   boxShadow: [
