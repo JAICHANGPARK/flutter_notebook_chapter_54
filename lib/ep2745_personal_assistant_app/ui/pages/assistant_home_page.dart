@@ -187,10 +187,12 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                                 ),
                             itemBuilder: (context, index) {
                               return Container(
+
                                 decoration: BoxDecoration(
                                   borderRadius: .circular(24),
                                 ),
                                 child: Column(
+                                  crossAxisAlignment: .start,
                                   children: [
                                     Icon(Icons.wallet),
                                     Text("Finance Adviser"),
