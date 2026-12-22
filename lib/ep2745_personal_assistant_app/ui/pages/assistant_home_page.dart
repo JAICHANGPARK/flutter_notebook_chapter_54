@@ -210,7 +210,7 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                                   mainAxisAlignment: .spaceBetween,
                                   spacing: 24,
                                   children: [
-                                    Icon(Icons.wallet),
+                                    Icon(Icons.wallet, size: 32,),
                                     Text(
                                       "Finance Adviser",
                                       style: TextStyle(fontWeight: .bold,
