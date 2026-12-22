@@ -186,12 +186,15 @@ class _AssistantHomePageState extends State<AssistantHomePage> {
                                   crossAxisCount: 2,
                                 ),
                             itemBuilder: (context, index) {
-                              return Container(child: Column(
-                                children: [
-                                  Icon(Icons.wallet),
-                                  Text("Finance Adviser")
-                                ],
-                              ));
+                              return Container(
+                                decoration: BoxDecoration(),
+                                child: Column(
+                                  children: [
+                                    Icon(Icons.wallet),
+                                    Text("Finance Adviser"),
+                                  ],
+                                ),
+                              );
                             },
                           ),
                         ),
