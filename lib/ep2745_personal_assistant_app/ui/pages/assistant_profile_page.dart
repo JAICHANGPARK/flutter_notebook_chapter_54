@@ -32,6 +32,7 @@ class _AssistantProfilePageState extends State<AssistantProfilePage> {
         ),
         Positioned.fill(
           child: SafeArea(
+            bottom: false,
             child: Column(
               children: [
                 Padding(
