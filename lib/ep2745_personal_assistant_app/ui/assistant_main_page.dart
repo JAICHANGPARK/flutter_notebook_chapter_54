@@ -59,52 +59,20 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
                     child: Container(
                       height: 52,
                       padding: .symmetric(horizontal: 16),
-                      decoration:  pageNum == 1
+                      decoration: pageNum == 0
                           ? ShapeDecoration(
-                        shape: StadiumBorder(),
-                        gradient: LinearGradient(
-                          begin: .bottomCenter,
-                          end: .topCenter,
-                          colors: [
-                            .fromRGBO(24, 133, 130, 1),
-                            .fromRGBO(31, 147, 188, 1),
-                          ],
-                        ),
-                      ) : null,
-                      child: pageNum == 0 ? Row(
-                        spacing: 4,
-                        children: [
-                          Icon(Icons.home_filled, color: Colors.white),
-                          Text("Home", style: TextStyle(color: Colors.white)),
-                        ],
-                      ) : IconButton(
-                      onPressed: () {},
-    icon: Icon(Icons.chat_bubble_outline),
-    ),
-                    ),
-                  ),
-                  GestureDetector(
-                    onTap: () {
-                      setState(() {
-                        pageNum = 1;
-                      });
-                    },
-                    child: Container(
-                      height: 52,
-                      padding: .symmetric(horizontal: 16),
-                      decoration:  pageNum == 1
-                          ? ShapeDecoration(
-                        shape: StadiumBorder(),
-                        gradient: LinearGradient(
-                          begin: .bottomCenter,
-                          end: .topCenter,
-                          colors: [
-                            .fromRGBO(24, 133, 130, 1),
-                            .fromRGBO(31, 147, 188, 1),
-                          ],
-                        ),
-                      ) : null,
-                      child: pageNum == 1
+                              shape: StadiumBorder(),
+                              gradient: LinearGradient(
+                                begin: .bottomCenter,
+                                end: .topCenter,
+                                colors: [
+                                  .fromRGBO(24, 133, 130, 1),
+                                  .fromRGBO(31, 147, 188, 1),
+                                ],
+                              ),
+                            )
+                          : null,
+                      child: pageNum == 0
                           ? Row(
                               spacing: 4,
                               children: [
@@ -117,6 +85,49 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
                             )
                           : IconButton(
                               onPressed: () {},
+                              icon: Icon(Icons.home_filled),
+                            ),
+                    ),
+                  ),
+                  GestureDetector(
+                    onTap: () {
+                      setState(() {
+                        pageNum = 1;
+                      });
+                    },
+                    child: Container(
+                      height: 52,
+                      padding: .symmetric(horizontal: 16),
+                      decoration: pageNum == 1
+                          ? ShapeDecoration(
+                              shape: StadiumBorder(),
+                              gradient: LinearGradient(
+                                begin: .bottomCenter,
+                                end: .topCenter,
+                                colors: [
+                                  .fromRGBO(24, 133, 130, 1),
+                                  .fromRGBO(31, 147, 188, 1),
+                                ],
+                              ),
+                            )
+                          : null,
+                      child: pageNum == 1
+                          ? Row(
+                              spacing: 4,
+                              children: [
+                                Icon(Icons.home_filled, color: Colors.white),
+                                Text(
+                                  "Home",
+                                  style: TextStyle(color: Colors.white),
+                                ),
+                              ],
+                            )
+                          : IconButton(
+                              onPressed: () {
+                                setState(() {
+                                                                  pageNum = 1;
+                                                                });
+                              },
                               icon: Icon(Icons.chat_bubble_outline),
                             ),
                     ),
