@@ -88,7 +88,8 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
                     child: Container(
                       height: 52,
                       padding: .symmetric(horizontal: 16),
-                      decoration: ShapeDecoration(
+                      decoration:  pageNum == 1
+                          ? ShapeDecoration(
                         shape: StadiumBorder(),
                         gradient: LinearGradient(
                           begin: .bottomCenter,
@@ -98,7 +99,7 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
                             .fromRGBO(31, 147, 188, 1),
                           ],
                         ),
-                      ),
+                      ) : null,
                       child: pageNum == 1
                           ? Row(
                               spacing: 4,
