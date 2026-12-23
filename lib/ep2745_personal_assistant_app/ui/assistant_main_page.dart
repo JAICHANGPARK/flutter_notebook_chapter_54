@@ -84,7 +84,11 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
                               ],
                             )
                           : IconButton(
-                              onPressed: () {},
+                              onPressed: () {
+                                setState(() {
+                                  pageNum = 0;
+                                });
+                              },
                               icon: Icon(Icons.home_filled),
                             ),
                     ),
@@ -115,9 +119,9 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
                           ? Row(
                               spacing: 4,
                               children: [
-                                Icon(Icons.home_filled, color: Colors.white),
+                                Icon(Icons.chat_bubble_outline, color: Colors.white),
                                 Text(
-                                  "Home",
+                                  "Chat",
                                   style: TextStyle(color: Colors.white),
                                 ),
                               ],
