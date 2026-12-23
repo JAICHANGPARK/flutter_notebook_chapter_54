@@ -46,12 +46,12 @@ class _AssistantProfilePageState extends State<AssistantProfilePage> {
                     ],
                   ),
                 ),
-                Gap(32),
+                Gap(82),
                 Expanded(child: Container(decoration: BoxDecoration(
                   color: Colors.white,
                   borderRadius: .only(topRight: .circular(32),
                   topLeft: .circular(32),)
-                ),))
+                ),),)
               ],
             ),
           ),
