@@ -11,6 +11,7 @@ class AssistantMainPage extends StatefulWidget {
 }
 
 class _AssistantMainPageState extends State<AssistantMainPage> {
+  int pageNum = 0;
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -18,6 +19,7 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
       body: Stack(
         children: [
           Positioned.fill(child: IndexedStack(
+            index: pageNum,
             children: [
               AssistantHomePage(),
               Container(),
