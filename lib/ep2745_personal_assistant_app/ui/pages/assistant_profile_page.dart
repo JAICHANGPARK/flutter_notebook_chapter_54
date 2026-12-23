@@ -29,6 +29,19 @@ class _AssistantProfilePageState extends State<AssistantProfilePage> {
             ),
           ),
         ),
+        Positioned.fill(child: Column(
+          children: [
+            Row(
+              children: [
+                CircleAvatar(),
+                Expanded(child: Center(child: Text("Profile"),)),
+                CircleAvatar(),
+                CircleAvatar(),
+              ],
+            )
+
+          ],
+        ))
       ],
     );
   }
