@@ -79,10 +79,44 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
                       ),
                     ),
                   ),
-                  IconButton(
-                    onPressed: () {},
-                    icon: Icon(Icons.chat_bubble_outline),
+                  GestureDetector(
+                    onTap: () {
+                      setState(() {
+                        pageNum = 0;
+                      });
+                    },
+                    child: Container(
+                      height: 52,
+                      padding: .symmetric(horizontal: 16),
+                      decoration: ShapeDecoration(
+                        shape: StadiumBorder(),
+                        gradient: LinearGradient(
+                          begin: .bottomCenter,
+                          end: .topCenter,
+                          colors: [
+                            .fromRGBO(24, 133, 130, 1),
+                            .fromRGBO(31, 147, 188, 1),
+                          ],
+                        ),
+                      ),
+                      child: pageNum == 1
+                          ? Row(
+                              spacing: 4,
+                              children: [
+                                Icon(Icons.home_filled, color: Colors.white),
+                                Text(
+                                  "Home",
+                                  style: TextStyle(color: Colors.white),
+                                ),
+                              ],
+                            )
+                          : IconButton(
+                              onPressed: () {},
+                              icon: Icon(Icons.chat_bubble_outline),
+                            ),
+                    ),
                   ),
+
                   IconButton(
                     onPressed: () {},
                     icon: Icon(Icons.timer_outlined),
