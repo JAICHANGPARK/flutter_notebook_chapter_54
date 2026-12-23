@@ -1,3 +1,4 @@
+import 'package:gap/gap.dart';
 import 'package:material_ui/material_ui.dart';
 
 class AssistantProfilePage extends StatefulWidget {
@@ -20,28 +21,41 @@ class _AssistantProfilePageState extends State<AssistantProfilePage> {
                 center: .topRight,
                 radius: .7,
                 colors: [
-                      .fromRGBO(77, 181, 184, 1),
-                      .fromRGBO(114, 190, 214, 1),
-                      .fromRGBO(118, 193, 218, 1),
-                      .fromRGBO(195, 232, 247, 1),
+                  .fromRGBO(77, 181, 184, 1),
+                  .fromRGBO(114, 190, 214, 1),
+                  .fromRGBO(118, 193, 218, 1),
+                  .fromRGBO(195, 232, 247, 1),
                 ],
               ),
             ),
           ),
         ),
-        Positioned.fill(child: Column(
-          children: [
-            Row(
+        Positioned.fill(
+          child: SafeArea(
+            child: Column(
               children: [
-                CircleAvatar(),
-                Expanded(child: Center(child: Text("Profile"),)),
-                CircleAvatar(),
-                CircleAvatar(),
+                Padding(
+                  padding: const EdgeInsets.all(16.0),
+                  child: Row(
+                    spacing: 4,
+                    children: [
+                      CircleAvatar(radius: 24),
+                      Expanded(child: Center(child: Text("Profile"))),
+                      CircleAvatar(radius: 24),
+                      CircleAvatar(radius: 24),
+                    ],
+                  ),
+                ),
+                Gap(32),
+                Expanded(child: Container(decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: .only(topRight: .circular(32),
+                  topLeft: .circular(32),)
+                ),))
               ],
-            )
-
-          ],
-        ))
+            ),
+          ),
+        ),
       ],
     );
   }
