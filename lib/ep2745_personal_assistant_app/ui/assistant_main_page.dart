@@ -18,15 +18,17 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
       backgroundColor: Colors.white,
       body: Stack(
         children: [
-          Positioned.fill(child: IndexedStack(
-            index: pageNum,
-            children: [
-              AssistantHomePage(),
-              Container(),
-              Container(),
-              AssistantProfilePage(),
-            ],
-          )),
+          Positioned.fill(
+            child: IndexedStack(
+              index: pageNum,
+              children: [
+                AssistantHomePage(),
+                Container(),
+                Container(),
+                AssistantProfilePage(),
+              ],
+            ),
+          ),
           Align(
             alignment: .bottomCenter,
             child: Container(
@@ -48,26 +50,33 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
                 mainAxisAlignment: .center,
                 mainAxisSize: .min,
                 children: [
-                  Container(
-                    height: 52,
-                    padding: .symmetric(horizontal: 16),
-                    decoration: ShapeDecoration(
-                      shape: StadiumBorder(),
-                      gradient: LinearGradient(
-                        begin: .bottomCenter,
-                        end: .topCenter,
-                        colors: [
-                          .fromRGBO(24, 133, 130, 1),
-                          .fromRGBO(31, 147, 188, 1),
+                  GestureDetector(
+                    onTap: () {
+                      setState(() {
+                        pageNum = 0;
+                      });
+                    },
+                    child: Container(
+                      height: 52,
+                      padding: .symmetric(horizontal: 16),
+                      decoration: ShapeDecoration(
+                        shape: StadiumBorder(),
+                        gradient: LinearGradient(
+                          begin: .bottomCenter,
+                          end: .topCenter,
+                          colors: [
+                            .fromRGBO(24, 133, 130, 1),
+                            .fromRGBO(31, 147, 188, 1),
+                          ],
+                        ),
+                      ),
+                      child: Row(
+                        spacing: 4,
+                        children: [
+                          Icon(Icons.home_filled, color: Colors.white),
+                          Text("Home", style: TextStyle(color: Colors.white)),
                         ],
                       ),
-                    ),
-                    child: Row(
-                      spacing: 4,
-                      children: [
-                        Icon(Icons.home_filled, color: Colors.white),
-                        Text("Home", style: TextStyle(color: Colors.white)),
-                      ],
                     ),
                   ),
                   IconButton(
