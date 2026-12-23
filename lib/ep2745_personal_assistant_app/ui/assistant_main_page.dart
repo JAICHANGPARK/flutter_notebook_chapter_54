@@ -59,7 +59,8 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
                     child: Container(
                       height: 52,
                       padding: .symmetric(horizontal: 16),
-                      decoration: ShapeDecoration(
+                      decoration:  pageNum == 1
+                          ? ShapeDecoration(
                         shape: StadiumBorder(),
                         gradient: LinearGradient(
                           begin: .bottomCenter,
@@ -69,20 +70,23 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
                             .fromRGBO(31, 147, 188, 1),
                           ],
                         ),
-                      ),
-                      child: Row(
+                      ) : null,
+                      child: pageNum == 0 ? Row(
                         spacing: 4,
                         children: [
                           Icon(Icons.home_filled, color: Colors.white),
                           Text("Home", style: TextStyle(color: Colors.white)),
                         ],
-                      ),
+                      ) : IconButton(
+                      onPressed: () {},
+    icon: Icon(Icons.chat_bubble_outline),
+    ),
                     ),
                   ),
                   GestureDetector(
                     onTap: () {
                       setState(() {
-                        pageNum = 0;
+                        pageNum = 1;
                       });
                     },
                     child: Container(
