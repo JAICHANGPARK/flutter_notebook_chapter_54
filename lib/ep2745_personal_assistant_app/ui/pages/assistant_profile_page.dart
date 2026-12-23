@@ -10,6 +10,26 @@ class AssistantProfilePage extends StatefulWidget {
 class _AssistantProfilePageState extends State<AssistantProfilePage> {
   @override
   Widget build(BuildContext context) {
-    return Stack();
+    return Stack(
+      children: [
+        Positioned.fill(
+          child: Container(
+            decoration: BoxDecoration(
+              color: Color.fromRGBO(175, 226, 245, 1),
+              gradient: RadialGradient(
+                center: .topRight,
+                radius: .7,
+                colors: [
+                      .fromRGBO(77, 181, 184, 1),
+                      .fromRGBO(114, 190, 214, 1),
+                      .fromRGBO(118, 193, 218, 1),
+                      .fromRGBO(195, 232, 247, 1),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ],
+    );
   }
 }
