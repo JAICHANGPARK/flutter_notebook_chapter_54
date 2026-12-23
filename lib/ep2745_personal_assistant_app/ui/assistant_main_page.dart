@@ -136,15 +136,93 @@ class _AssistantMainPageState extends State<AssistantMainPage> {
                             ),
                     ),
                   ),
+                  GestureDetector(
+                    onTap: () {
+                      setState(() {
+                        pageNum = 2;
+                      });
+                    },
+                    child: Container(
+                      height: 52,
+                      padding: .symmetric(horizontal: 16),
+                      decoration: pageNum == 2
+                          ? ShapeDecoration(
+                        shape: StadiumBorder(),
+                        gradient: LinearGradient(
+                          begin: .bottomCenter,
+                          end: .topCenter,
+                          colors: [
+                                .fromRGBO(24, 133, 130, 1),
+                                .fromRGBO(31, 147, 188, 1),
+                          ],
+                        ),
+                      )
+                          : null,
+                      child: pageNum == 2
+                          ? Row(
+                        spacing: 4,
+                        children: [
+                          Icon(Icons.timer_outlined, color: Colors.white),
+                          Text(
+                            "History",
+                            style: TextStyle(color: Colors.white),
+                          ),
+                        ],
+                      )
+                          : IconButton(
+                        onPressed: () {
+                          setState(() {
+                            pageNum = 2;
+                          });
+                        },
+                        icon: Icon(Icons.timer_outlined),
+                      ),
+                    ),
+                  ),
+                  GestureDetector(
+                    onTap: () {
+                      setState(() {
+                        pageNum = 3;
+                      });
+                    },
+                    child: Container(
+                      height: 52,
+                      padding: .symmetric(horizontal: 16),
+                      decoration: pageNum == 3
+                          ? ShapeDecoration(
+                        shape: StadiumBorder(),
+                        gradient: LinearGradient(
+                          begin: .bottomCenter,
+                          end: .topCenter,
+                          colors: [
+                                .fromRGBO(24, 133, 130, 1),
+                                .fromRGBO(31, 147, 188, 1),
+                          ],
+                        ),
+                      )
+                          : null,
+                      child: pageNum == 3
+                          ? Row(
+                        spacing: 4,
+                        children: [
+                          Icon(Icons.person_3_outlined, color: Colors.white),
+                          Text(
+                            "Profile",
+                            style: TextStyle(color: Colors.white),
+                          ),
+                        ],
+                      )
+                          : IconButton(
+                        onPressed: () {
+                          setState(() {
+                            pageNum = 3;
+                          });
+                        },
+                        icon: Icon(Icons.person_3_outlined),
+                      ),
+                    ),
+                  ),
 
-                  IconButton(
-                    onPressed: () {},
-                    icon: Icon(Icons.timer_outlined),
-                  ),
-                  IconButton(
-                    onPressed: () {},
-                    icon: Icon(Icons.person_3_outlined),
-                  ),
                 ],
               ),
             ),
