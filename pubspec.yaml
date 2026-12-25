@@ -10,7 +10,7 @@ dependencies:
   flutter:
     sdk: flutter
   material_ui: ^1.14.0
-  gap: ^3.1.0
+  gap: ^3.1.1
   hugeicons: ^4.5.0
 
 dev_dependencies:
